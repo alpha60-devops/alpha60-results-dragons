@@ -6,6 +6,12 @@
     "data_version": "2025-09-22",
     "data_btiha_sort": 1,
     "ip_geolocation_version": "6:1777968300",
+    "sample_duration": "2024-07-29-to-2025-01-26",
+    "sample_days": 182,
+    "sample_year_start": 2024,
+    "sample_year_end": 2025,
+    "sample_day_year_start": 211,
+    "sample_day_year_end": 26,
     "collection_week": [
         {
             "number": "week-00001",
