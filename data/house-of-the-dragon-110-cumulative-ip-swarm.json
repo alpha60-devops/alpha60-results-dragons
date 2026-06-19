@@ -1,0 +1,946 @@
+{
+    "collection_name": "House of the Dragon",
+    "collection_id": "110",
+    "collection_key": "house-of-the-dragon-110",
+    "collection_notes": "",
+    "data_version": "2025-09-22",
+    "data_btiha_sort": 1,
+    "ip_geolocation_version": "6:1777968300",
+    "swarm_analysis": [
+        {
+            "analysis_pass": "anomalies_and_tor_exit_nodes",
+            "udownloaders_total": 21443189,
+            "udownloaders_anomaly_ip_only": 0,
+            "udownloaders_anomaly_null_island": 0,
+            "udownloaders_anomaly_null_country": 0,
+            "udownloaders_tor_exit_nodes_used": 826,
+            "udownloaders_tor_exit_nodes_used_percentage": "34.16",
+            "uuploaders_total": 7471575,
+            "uuploaders_anomaly_ip_only": 0,
+            "uuploaders_anomaly_null_island": 0,
+            "uuploaders_anomaly_null_country": 0,
+            "uuploaders_tor_exit_nodes_used": 0,
+            "uuploaders_tor_exit_nodes_used_percentage": "0.00",
+            "tor_exit_nodes_size": 2418
+        },
+        {
+            "analysis_pass": "privacy",
+            "global": [
+                {
+                    "udownloaders_total": 21443189,
+                    "udownloaders_privacy": 0,
+                    "udownloaders_privacy_percentage": "0.00",
+                    "udownloaders_hosting": 2969493,
+                    "udownloaders_hosting_percentage": "13.85",
+                    "udownloaders_proxy": 11254,
+                    "udownloaders_proxy_percentage": "0.05",
+                    "udownloaders_relay": 32292,
+                    "udownloaders_relay_percentage": "0.15",
+                    "udownloaders_service": 1297599,
+                    "udownloaders_service_percentage": "6.05",
+                    "udownloaders_tor": 5073,
+                    "udownloaders_tor_percentage": "0.02",
+                    "udownloaders_vpn": 1479525,
+                    "udownloaders_vpn_percentage": "6.90"
+                },
+                {
+                    "uuploaders_total": 7471575,
+                    "uuploaders_privacy": 0,
+                    "uuploaders_privacy_percentage": "0.00",
+                    "uuploaders_hosting": 953875,
+                    "uuploaders_hosting_percentage": "12.77",
+                    "uuploaders_proxy": 4543,
+                    "uuploaders_proxy_percentage": "0.06",
+                    "uuploaders_relay": 11895,
+                    "uuploaders_relay_percentage": "0.16",
+                    "uuploaders_service": 419089,
+                    "uuploaders_service_percentage": "5.61",
+                    "uuploaders_tor": 315,
+                    "uuploaders_tor_percentage": "0.00",
+                    "uuploaders_vpn": 468073,
+                    "uuploaders_vpn_percentage": "6.26"
+                }
+            ],
+            "by_country": [
+                {
+                    "bra_udownloaders_total": 611014,
+                    "bra_udownloaders_privacy": 0,
+                    "bra_udownloaders_privacy_percentage": "0.00",
+                    "bra_udownloaders_hosting": 17351,
+                    "bra_udownloaders_hosting_percentage": "2.84",
+                    "bra_udownloaders_proxy": 21,
+                    "bra_udownloaders_proxy_percentage": "0.00",
+                    "bra_udownloaders_relay": 150,
+                    "bra_udownloaders_relay_percentage": "0.02",
+                    "bra_udownloaders_service": 6684,
+                    "bra_udownloaders_service_percentage": "1.09",
+                    "bra_udownloaders_tor": 0,
+                    "bra_udownloaders_tor_percentage": "0.00",
+                    "bra_udownloaders_vpn": 9113,
+                    "bra_udownloaders_vpn_percentage": "1.49"
+                },
+                {
+                    "can_udownloaders_total": 439965,
+                    "can_udownloaders_privacy": 0,
+                    "can_udownloaders_privacy_percentage": "0.00",
+                    "can_udownloaders_hosting": 142734,
+                    "can_udownloaders_hosting_percentage": "32.44",
+                    "can_udownloaders_proxy": 1662,
+                    "can_udownloaders_proxy_percentage": "0.38",
+                    "can_udownloaders_relay": 575,
+                    "can_udownloaders_relay_percentage": "0.13",
+                    "can_udownloaders_service": 103175,
+                    "can_udownloaders_service_percentage": "23.45",
+                    "can_udownloaders_tor": 29,
+                    "can_udownloaders_tor_percentage": "0.01",
+                    "can_udownloaders_vpn": 106634,
+                    "can_udownloaders_vpn_percentage": "24.24"
+                },
+                {
+                    "chn_udownloaders_total": 392496,
+                    "chn_udownloaders_privacy": 0,
+                    "chn_udownloaders_privacy_percentage": "0.00",
+                    "chn_udownloaders_hosting": 12934,
+                    "chn_udownloaders_hosting_percentage": "3.30",
+                    "chn_udownloaders_proxy": 51,
+                    "chn_udownloaders_proxy_percentage": "0.01",
+                    "chn_udownloaders_relay": 0,
+                    "chn_udownloaders_relay_percentage": "0.00",
+                    "chn_udownloaders_service": 15,
+                    "chn_udownloaders_service_percentage": "0.00",
+                    "chn_udownloaders_tor": 0,
+                    "chn_udownloaders_tor_percentage": "0.00",
+                    "chn_udownloaders_vpn": 3813,
+                    "chn_udownloaders_vpn_percentage": "0.97"
+                },
+                {
+                    "deu_udownloaders_total": 379771,
+                    "deu_udownloaders_privacy": 0,
+                    "deu_udownloaders_privacy_percentage": "0.00",
+                    "deu_udownloaders_hosting": 184190,
+                    "deu_udownloaders_hosting_percentage": "48.50",
+                    "deu_udownloaders_proxy": 313,
+                    "deu_udownloaders_proxy_percentage": "0.08",
+                    "deu_udownloaders_relay": 1953,
+                    "deu_udownloaders_relay_percentage": "0.51",
+                    "deu_udownloaders_service": 44256,
+                    "deu_udownloaders_service_percentage": "11.65",
+                    "deu_udownloaders_tor": 2570,
+                    "deu_udownloaders_tor_percentage": "0.68",
+                    "deu_udownloaders_vpn": 47055,
+                    "deu_udownloaders_vpn_percentage": "12.39"
+                },
+                {
+                    "esp_udownloaders_total": 243597,
+                    "esp_udownloaders_privacy": 0,
+                    "esp_udownloaders_privacy_percentage": "0.00",
+                    "esp_udownloaders_hosting": 22812,
+                    "esp_udownloaders_hosting_percentage": "9.36",
+                    "esp_udownloaders_proxy": 139,
+                    "esp_udownloaders_proxy_percentage": "0.06",
+                    "esp_udownloaders_relay": 140,
+                    "esp_udownloaders_relay_percentage": "0.06",
+                    "esp_udownloaders_service": 14616,
+                    "esp_udownloaders_service_percentage": "6.00",
+                    "esp_udownloaders_tor": 0,
+                    "esp_udownloaders_tor_percentage": "0.00",
+                    "esp_udownloaders_vpn": 15370,
+                    "esp_udownloaders_vpn_percentage": "6.31"
+                },
+                {
+                    "fra_udownloaders_total": 503969,
+                    "fra_udownloaders_privacy": 0,
+                    "fra_udownloaders_privacy_percentage": "0.00",
+                    "fra_udownloaders_hosting": 157752,
+                    "fra_udownloaders_hosting_percentage": "31.30",
+                    "fra_udownloaders_proxy": 183,
+                    "fra_udownloaders_proxy_percentage": "0.04",
+                    "fra_udownloaders_relay": 661,
+                    "fra_udownloaders_relay_percentage": "0.13",
+                    "fra_udownloaders_service": 40217,
+                    "fra_udownloaders_service_percentage": "7.98",
+                    "fra_udownloaders_tor": 152,
+                    "fra_udownloaders_tor_percentage": "0.03",
+                    "fra_udownloaders_vpn": 45374,
+                    "fra_udownloaders_vpn_percentage": "9.00"
+                },
+                {
+                    "hkg_udownloaders_total": 73447,
+                    "hkg_udownloaders_privacy": 0,
+                    "hkg_udownloaders_privacy_percentage": "0.00",
+                    "hkg_udownloaders_hosting": 25953,
+                    "hkg_udownloaders_hosting_percentage": "35.34",
+                    "hkg_udownloaders_proxy": 106,
+                    "hkg_udownloaders_proxy_percentage": "0.14",
+                    "hkg_udownloaders_relay": 305,
+                    "hkg_udownloaders_relay_percentage": "0.42",
+                    "hkg_udownloaders_service": 8452,
+                    "hkg_udownloaders_service_percentage": "11.51",
+                    "hkg_udownloaders_tor": 5,
+                    "hkg_udownloaders_tor_percentage": "0.01",
+                    "hkg_udownloaders_vpn": 9109,
+                    "hkg_udownloaders_vpn_percentage": "12.40"
+                },
+                {
+                    "jpn_udownloaders_total": 143147,
+                    "jpn_udownloaders_privacy": 0,
+                    "jpn_udownloaders_privacy_percentage": "0.00",
+                    "jpn_udownloaders_hosting": 26821,
+                    "jpn_udownloaders_hosting_percentage": "18.74",
+                    "jpn_udownloaders_proxy": 169,
+                    "jpn_udownloaders_proxy_percentage": "0.12",
+                    "jpn_udownloaders_relay": 106,
+                    "jpn_udownloaders_relay_percentage": "0.07",
+                    "jpn_udownloaders_service": 14937,
+                    "jpn_udownloaders_service_percentage": "10.43",
+                    "jpn_udownloaders_tor": 2,
+                    "jpn_udownloaders_tor_percentage": "0.00",
+                    "jpn_udownloaders_vpn": 15892,
+                    "jpn_udownloaders_vpn_percentage": "11.10"
+                },
+                {
+                    "kor_udownloaders_total": 573439,
+                    "kor_udownloaders_privacy": 0,
+                    "kor_udownloaders_privacy_percentage": "0.00",
+                    "kor_udownloaders_hosting": 16999,
+                    "kor_udownloaders_hosting_percentage": "2.96",
+                    "kor_udownloaders_proxy": 147,
+                    "kor_udownloaders_proxy_percentage": "0.03",
+                    "kor_udownloaders_relay": 124,
+                    "kor_udownloaders_relay_percentage": "0.02",
+                    "kor_udownloaders_service": 2007,
+                    "kor_udownloaders_service_percentage": "0.35",
+                    "kor_udownloaders_tor": 0,
+                    "kor_udownloaders_tor_percentage": "0.00",
+                    "kor_udownloaders_vpn": 5372,
+                    "kor_udownloaders_vpn_percentage": "0.94"
+                },
+                {
+                    "mex_udownloaders_total": 172675,
+                    "mex_udownloaders_privacy": 0,
+                    "mex_udownloaders_privacy_percentage": "0.00",
+                    "mex_udownloaders_hosting": 6497,
+                    "mex_udownloaders_hosting_percentage": "3.76",
+                    "mex_udownloaders_proxy": 5,
+                    "mex_udownloaders_proxy_percentage": "0.00",
+                    "mex_udownloaders_relay": 36,
+                    "mex_udownloaders_relay_percentage": "0.02",
+                    "mex_udownloaders_service": 3916,
+                    "mex_udownloaders_service_percentage": "2.27",
+                    "mex_udownloaders_tor": 8,
+                    "mex_udownloaders_tor_percentage": "0.00",
+                    "mex_udownloaders_vpn": 4195,
+                    "mex_udownloaders_vpn_percentage": "2.43"
+                },
+                {
+                    "nld_udownloaders_total": 548530,
+                    "nld_udownloaders_privacy": 0,
+                    "nld_udownloaders_privacy_percentage": "0.00",
+                    "nld_udownloaders_hosting": 405847,
+                    "nld_udownloaders_hosting_percentage": "73.99",
+                    "nld_udownloaders_proxy": 4351,
+                    "nld_udownloaders_proxy_percentage": "0.79",
+                    "nld_udownloaders_relay": 907,
+                    "nld_udownloaders_relay_percentage": "0.17",
+                    "nld_udownloaders_service": 175508,
+                    "nld_udownloaders_service_percentage": "32.00",
+                    "nld_udownloaders_tor": 463,
+                    "nld_udownloaders_tor_percentage": "0.08",
+                    "nld_udownloaders_vpn": 193019,
+                    "nld_udownloaders_vpn_percentage": "35.19"
+                },
+                {
+                    "rus_udownloaders_total": 4691666,
+                    "rus_udownloaders_privacy": 0,
+                    "rus_udownloaders_privacy_percentage": "0.00",
+                    "rus_udownloaders_hosting": 158910,
+                    "rus_udownloaders_hosting_percentage": "3.39",
+                    "rus_udownloaders_proxy": 536,
+                    "rus_udownloaders_proxy_percentage": "0.01",
+                    "rus_udownloaders_relay": 4213,
+                    "rus_udownloaders_relay_percentage": "0.09",
+                    "rus_udownloaders_service": 28534,
+                    "rus_udownloaders_service_percentage": "0.61",
+                    "rus_udownloaders_tor": 0,
+                    "rus_udownloaders_tor_percentage": "0.00",
+                    "rus_udownloaders_vpn": 88144,
+                    "rus_udownloaders_vpn_percentage": "1.88"
+                },
+                {
+                    "swe_udownloaders_total": 137866,
+                    "swe_udownloaders_privacy": 0,
+                    "swe_udownloaders_privacy_percentage": "0.00",
+                    "swe_udownloaders_hosting": 54916,
+                    "swe_udownloaders_hosting_percentage": "39.83",
+                    "swe_udownloaders_proxy": 588,
+                    "swe_udownloaders_proxy_percentage": "0.43",
+                    "swe_udownloaders_relay": 108,
+                    "swe_udownloaders_relay_percentage": "0.08",
+                    "swe_udownloaders_service": 34466,
+                    "swe_udownloaders_service_percentage": "25.00",
+                    "swe_udownloaders_tor": 227,
+                    "swe_udownloaders_tor_percentage": "0.16",
+                    "swe_udownloaders_vpn": 35365,
+                    "swe_udownloaders_vpn_percentage": "25.65"
+                },
+                {
+                    "tur_udownloaders_total": 423401,
+                    "tur_udownloaders_privacy": 0,
+                    "tur_udownloaders_privacy_percentage": "0.00",
+                    "tur_udownloaders_hosting": 7150,
+                    "tur_udownloaders_hosting_percentage": "1.69",
+                    "tur_udownloaders_proxy": 0,
+                    "tur_udownloaders_proxy_percentage": "0.00",
+                    "tur_udownloaders_relay": 354,
+                    "tur_udownloaders_relay_percentage": "0.08",
+                    "tur_udownloaders_service": 2744,
+                    "tur_udownloaders_service_percentage": "0.65",
+                    "tur_udownloaders_tor": 2,
+                    "tur_udownloaders_tor_percentage": "0.00",
+                    "tur_udownloaders_vpn": 3073,
+                    "tur_udownloaders_vpn_percentage": "0.73"
+                },
+                {
+                    "ukr_udownloaders_total": 593238,
+                    "ukr_udownloaders_privacy": 0,
+                    "ukr_udownloaders_privacy_percentage": "0.00",
+                    "ukr_udownloaders_hosting": 34167,
+                    "ukr_udownloaders_hosting_percentage": "5.76",
+                    "ukr_udownloaders_proxy": 81,
+                    "ukr_udownloaders_proxy_percentage": "0.01",
+                    "ukr_udownloaders_relay": 1556,
+                    "ukr_udownloaders_relay_percentage": "0.26",
+                    "ukr_udownloaders_service": 6523,
+                    "ukr_udownloaders_service_percentage": "1.10",
+                    "ukr_udownloaders_tor": 6,
+                    "ukr_udownloaders_tor_percentage": "0.00",
+                    "ukr_udownloaders_vpn": 13442,
+                    "ukr_udownloaders_vpn_percentage": "2.27"
+                },
+                {
+                    "usa_udownloaders_total": 1523696,
+                    "usa_udownloaders_privacy": 0,
+                    "usa_udownloaders_privacy_percentage": "0.00",
+                    "usa_udownloaders_hosting": 856430,
+                    "usa_udownloaders_hosting_percentage": "56.21",
+                    "usa_udownloaders_proxy": 581,
+                    "usa_udownloaders_proxy_percentage": "0.04",
+                    "usa_udownloaders_relay": 2163,
+                    "usa_udownloaders_relay_percentage": "0.14",
+                    "usa_udownloaders_service": 371459,
+                    "usa_udownloaders_service_percentage": "24.38",
+                    "usa_udownloaders_tor": 720,
+                    "usa_udownloaders_tor_percentage": "0.05",
+                    "usa_udownloaders_vpn": 397487,
+                    "usa_udownloaders_vpn_percentage": "26.09"
+                }
+            ]
+        },
+        {
+            "analysis_pass": "carrier_mobile_wireless",
+            "global": [
+                {
+                    "udownloaders_total": 21443189,
+                    "udownloaders_carrier": 2813764,
+                    "udownloaders_carrier_percentage": "13.12",
+                    "udownloaders_mobile_networks": []
+                },
+                {
+                    "uuploaders_total": 7471575,
+                    "uuploaders_carrier": 1058979,
+                    "uuploaders_carrier_percentage": "14.17",
+                    "uuploaders_mobile_networks": []
+                }
+            ],
+            "by_country": [
+                {
+                    "bra_udownloaders_total": 611014,
+                    "bra_udownloaders_carrier": 17650,
+                    "bra_udownloaders_carrier_percentage": "2.89",
+                    "bra_udownloaders_mobile_networks": [
+                        {
+                            "bra_udownloaders_total": 6007,
+                            "network_id": "724_05_Claro"
+                        },
+                        {
+                            "bra_udownloaders_total": 4145,
+                            "network_id": "724_77_Brisanet"
+                        },
+                        {
+                            "bra_udownloaders_total": 3123,
+                            "network_id": "724_02_TIM"
+                        },
+                        {
+                            "bra_udownloaders_total": 2996,
+                            "network_id": "724_06_Vivo"
+                        },
+                        {
+                            "bra_udownloaders_total": 830,
+                            "network_id": "724_34_Algar Telecom"
+                        },
+                        {
+                            "bra_udownloaders_total": 350,
+                            "network_id": "724_03_TIM"
+                        },
+                        {
+                            "bra_udownloaders_total": 144,
+                            "network_id": "724_15_Sercomtel"
+                        },
+                        {
+                            "bra_udownloaders_total": 42,
+                            "network_id": "724_11_Vivo"
+                        },
+                        {
+                            "bra_udownloaders_total": 11,
+                            "network_id": "724_99_Local"
+                        }
+                    ]
+                },
+                {
+                    "can_udownloaders_total": 439965,
+                    "can_udownloaders_carrier": 63227,
+                    "can_udownloaders_carrier_percentage": "14.37",
+                    "can_udownloaders_mobile_networks": [
+                        {
+                            "can_udownloaders_total": 48028,
+                            "network_id": "302_610_Bell Mobility"
+                        },
+                        {
+                            "can_udownloaders_total": 6817,
+                            "network_id": "302_720_Rogers Wireless"
+                        },
+                        {
+                            "can_udownloaders_total": 2652,
+                            "network_id": "302_500_Videotron"
+                        },
+                        {
+                            "can_udownloaders_total": 2271,
+                            "network_id": "302_780_SaskTel"
+                        },
+                        {
+                            "can_udownloaders_total": 1560,
+                            "network_id": "302_270_EastLink"
+                        },
+                        {
+                            "can_udownloaders_total": 848,
+                            "network_id": "302_131_Xplore"
+                        },
+                        {
+                            "can_udownloaders_total": 422,
+                            "network_id": "302_490_Freedom Mobile"
+                        },
+                        {
+                            "can_udownloaders_total": 291,
+                            "network_id": "302_650_TBaytel"
+                        },
+                        {
+                            "can_udownloaders_total": 149,
+                            "network_id": "302_940_Wightman Mobility"
+                        },
+                        {
+                            "can_udownloaders_total": 130,
+                            "network_id": "302_670_CityTel Mobility"
+                        },
+                        {
+                            "can_udownloaders_total": 25,
+                            "network_id": "302_620_ICE Wireless"
+                        },
+                        {
+                            "can_udownloaders_total": 19,
+                            "network_id": "302_380_Keewaytinook Mobile"
+                        },
+                        {
+                            "can_udownloaders_total": 13,
+                            "network_id": "302_370_Fido"
+                        }
+                    ]
+                },
+                {
+                    "chn_udownloaders_total": 392496,
+                    "chn_udownloaders_carrier": 10738,
+                    "chn_udownloaders_carrier_percentage": "2.74",
+                    "chn_udownloaders_mobile_networks": [
+                        {
+                            "chn_udownloaders_total": 5204,
+                            "network_id": "460_01_China Unicom"
+                        },
+                        {
+                            "chn_udownloaders_total": 3896,
+                            "network_id": "460_00_China Mobile"
+                        },
+                        {
+                            "chn_udownloaders_total": 1001,
+                            "network_id": "460_11_China Telecom"
+                        },
+                        {
+                            "chn_udownloaders_total": 517,
+                            "network_id": "460_04_China Mobile"
+                        },
+                        {
+                            "chn_udownloaders_total": 120,
+                            "network_id": "460_02_China Mobile"
+                        }
+                    ]
+                },
+                {
+                    "deu_udownloaders_total": 379771,
+                    "deu_udownloaders_carrier": 14942,
+                    "deu_udownloaders_carrier_percentage": "3.93",
+                    "deu_udownloaders_mobile_networks": [
+                        {
+                            "deu_udownloaders_total": 9770,
+                            "network_id": "262_02_Vodafone"
+                        },
+                        {
+                            "deu_udownloaders_total": 3164,
+                            "network_id": "262_03_O2"
+                        },
+                        {
+                            "deu_udownloaders_total": 2008,
+                            "network_id": "262_01_Telekom"
+                        }
+                    ]
+                },
+                {
+                    "esp_udownloaders_total": 243597,
+                    "esp_udownloaders_carrier": 20819,
+                    "esp_udownloaders_carrier_percentage": "8.55",
+                    "esp_udownloaders_mobile_networks": [
+                        {
+                            "esp_udownloaders_total": 14168,
+                            "network_id": "214_03_Orange"
+                        },
+                        {
+                            "esp_udownloaders_total": 3249,
+                            "network_id": "214_22_DIGI mobil"
+                        },
+                        {
+                            "esp_udownloaders_total": 2924,
+                            "network_id": "214_07_Movistar"
+                        },
+                        {
+                            "esp_udownloaders_total": 478,
+                            "network_id": "214_01_Vodafone"
+                        }
+                    ]
+                },
+                {
+                    "fra_udownloaders_total": 503969,
+                    "fra_udownloaders_carrier": 147534,
+                    "fra_udownloaders_carrier_percentage": "29.27",
+                    "fra_udownloaders_mobile_networks": [
+                        {
+                            "fra_udownloaders_total": 45081,
+                            "network_id": "208_15_Free"
+                        },
+                        {
+                            "fra_udownloaders_total": 42890,
+                            "network_id": "208_01_Orange"
+                        },
+                        {
+                            "fra_udownloaders_total": 39043,
+                            "network_id": "208_20_Bouygues"
+                        },
+                        {
+                            "fra_udownloaders_total": 20473,
+                            "network_id": "208_10_SFR"
+                        },
+                        {
+                            "fra_udownloaders_total": 47,
+                            "network_id": "208_09_SFR"
+                        }
+                    ]
+                },
+                {
+                    "hkg_udownloaders_total": 73447,
+                    "hkg_udownloaders_carrier": 1516,
+                    "hkg_udownloaders_carrier_percentage": "2.06",
+                    "hkg_udownloaders_mobile_networks": [
+                        {
+                            "hkg_udownloaders_total": 708,
+                            "network_id": "454_03_3"
+                        },
+                        {
+                            "hkg_udownloaders_total": 391,
+                            "network_id": "454_00_1O1O / One2Free / New World Mobility / SUNMobile"
+                        },
+                        {
+                            "hkg_udownloaders_total": 322,
+                            "network_id": "454_12_CMCC HK"
+                        },
+                        {
+                            "hkg_udownloaders_total": 95,
+                            "network_id": "454_06_SmarTone"
+                        }
+                    ]
+                },
+                {
+                    "jpn_udownloaders_total": 143147,
+                    "jpn_udownloaders_carrier": 34882,
+                    "jpn_udownloaders_carrier_percentage": "24.37",
+                    "jpn_udownloaders_mobile_networks": [
+                        {
+                            "jpn_udownloaders_total": 18400,
+                            "network_id": "440_50_au"
+                        },
+                        {
+                            "jpn_udownloaders_total": 14910,
+                            "network_id": "440_10_NTT docomo"
+                        },
+                        {
+                            "jpn_udownloaders_total": 1266,
+                            "network_id": "440_20_SoftBank"
+                        },
+                        {
+                            "jpn_udownloaders_total": 306,
+                            "network_id": "440_11_Rakuten Mobile"
+                        }
+                    ]
+                },
+                {
+                    "kor_udownloaders_total": 573439,
+                    "kor_udownloaders_carrier": 11216,
+                    "kor_udownloaders_carrier_percentage": "1.96",
+                    "kor_udownloaders_mobile_networks": [
+                        {
+                            "kor_udownloaders_total": 4671,
+                            "network_id": "450_06_LG U+"
+                        },
+                        {
+                            "kor_udownloaders_total": 4053,
+                            "network_id": "450_08_olleh"
+                        },
+                        {
+                            "kor_udownloaders_total": 2492,
+                            "network_id": "450_05_SKTelecom"
+                        }
+                    ]
+                },
+                {
+                    "mex_udownloaders_total": 172675,
+                    "mex_udownloaders_carrier": 2824,
+                    "mex_udownloaders_carrier_percentage": "1.64",
+                    "mex_udownloaders_mobile_networks": [
+                        {
+                            "mex_udownloaders_total": 1669,
+                            "network_id": "334_020_Telcel"
+                        },
+                        {
+                            "mex_udownloaders_total": 635,
+                            "network_id": "334_140_Red Compartida"
+                        },
+                        {
+                            "mex_udownloaders_total": 520,
+                            "network_id": "334_050_AT&T / Unefon"
+                        }
+                    ]
+                },
+                {
+                    "nld_udownloaders_total": 548530,
+                    "nld_udownloaders_carrier": 11114,
+                    "nld_udownloaders_carrier_percentage": "2.03",
+                    "nld_udownloaders_mobile_networks": [
+                        {
+                            "nld_udownloaders_total": 5443,
+                            "network_id": "204_16_Odido"
+                        },
+                        {
+                            "nld_udownloaders_total": 2675,
+                            "network_id": "204_04_Vodafone"
+                        },
+                        {
+                            "nld_udownloaders_total": 2420,
+                            "network_id": "204_08_KPN"
+                        },
+                        {
+                            "nld_udownloaders_total": 576,
+                            "network_id": "204_02_Odido"
+                        }
+                    ]
+                },
+                {
+                    "rus_udownloaders_total": 4691666,
+                    "rus_udownloaders_carrier": 397044,
+                    "rus_udownloaders_carrier_percentage": "8.46",
+                    "rus_udownloaders_mobile_networks": [
+                        {
+                            "rus_udownloaders_total": 156008,
+                            "network_id": "250_02_MegaFon"
+                        },
+                        {
+                            "rus_udownloaders_total": 103314,
+                            "network_id": "250_01_MTS"
+                        },
+                        {
+                            "rus_udownloaders_total": 71966,
+                            "network_id": "250_99_Beeline"
+                        },
+                        {
+                            "rus_udownloaders_total": 63766,
+                            "network_id": "250_20_t2"
+                        },
+                        {
+                            "rus_udownloaders_total": 1709,
+                            "network_id": "250_35_MOTIV"
+                        },
+                        {
+                            "rus_udownloaders_total": 232,
+                            "network_id": "250_96_+7Telecom"
+                        },
+                        {
+                            "rus_udownloaders_total": 43,
+                            "network_id": "250_50_SberMobile"
+                        },
+                        {
+                            "rus_udownloaders_total": 6,
+                            "network_id": "250_19_Alfa-Mobile"
+                        }
+                    ]
+                },
+                {
+                    "swe_udownloaders_total": 137866,
+                    "swe_udownloaders_carrier": 6283,
+                    "swe_udownloaders_carrier_percentage": "4.56",
+                    "swe_udownloaders_mobile_networks": [
+                        {
+                            "swe_udownloaders_total": 1932,
+                            "network_id": "240_02_3"
+                        },
+                        {
+                            "swe_udownloaders_total": 1660,
+                            "network_id": "240_01_Telia"
+                        },
+                        {
+                            "swe_udownloaders_total": 1483,
+                            "network_id": "240_07_Tele2"
+                        },
+                        {
+                            "swe_udownloaders_total": 1194,
+                            "network_id": "240_08_Telenor"
+                        },
+                        {
+                            "swe_udownloaders_total": 14,
+                            "network_id": "240_42_Telenor IoT"
+                        }
+                    ]
+                },
+                {
+                    "tur_udownloaders_total": 423401,
+                    "tur_udownloaders_carrier": 31011,
+                    "tur_udownloaders_carrier_percentage": "7.32",
+                    "tur_udownloaders_mobile_networks": [
+                        {
+                            "tur_udownloaders_total": 12733,
+                            "network_id": "286_01_Turkcell"
+                        },
+                        {
+                            "tur_udownloaders_total": 11860,
+                            "network_id": "286_03_Türk Telekom"
+                        },
+                        {
+                            "tur_udownloaders_total": 6418,
+                            "network_id": "286_02_Vodafone"
+                        }
+                    ]
+                },
+                {
+                    "ukr_udownloaders_total": 593238,
+                    "ukr_udownloaders_carrier": 58534,
+                    "ukr_udownloaders_carrier_percentage": "9.87",
+                    "ukr_udownloaders_mobile_networks": [
+                        {
+                            "ukr_udownloaders_total": 33925,
+                            "network_id": "255_03_Kyivstar"
+                        },
+                        {
+                            "ukr_udownloaders_total": 13238,
+                            "network_id": "255_06_lifecell"
+                        },
+                        {
+                            "ukr_udownloaders_total": 11371,
+                            "network_id": "255_01_Vodafone"
+                        }
+                    ]
+                },
+                {
+                    "usa_udownloaders_total": 1523696,
+                    "usa_udownloaders_carrier": 81139,
+                    "usa_udownloaders_carrier_percentage": "5.33",
+                    "usa_udownloaders_mobile_networks": [
+                        {
+                            "usa_udownloaders_total": 19743,
+                            "network_id": "310_410_AT&T"
+                        },
+                        {
+                            "usa_udownloaders_total": 14550,
+                            "network_id": "311_480_Verizon"
+                        },
+                        {
+                            "usa_udownloaders_total": 450,
+                            "network_id": "311_580_UScellular"
+                        },
+                        {
+                            "usa_udownloaders_total": 228,
+                            "network_id": "311_370_GCI Wireless"
+                        },
+                        {
+                            "usa_udownloaders_total": 94,
+                            "network_id": "310_320_Cellular One"
+                        },
+                        {
+                            "usa_udownloaders_total": 48,
+                            "network_id": "311_040_Choice Wireless"
+                        },
+                        {
+                            "usa_udownloaders_total": 33,
+                            "network_id": "311_450_PTCI"
+                        },
+                        {
+                            "usa_udownloaders_total": 26,
+                            "network_id": "310_450_Viaero"
+                        },
+                        {
+                            "usa_udownloaders_total": 24,
+                            "network_id": "311_080_Pine Cellular"
+                        },
+                        {
+                            "usa_udownloaders_total": 24,
+                            "network_id": "310_020_Union Wireless"
+                        },
+                        {
+                            "usa_udownloaders_total": 13,
+                            "network_id": "312_150_NorthwestCell"
+                        },
+                        {
+                            "usa_udownloaders_total": 12,
+                            "network_id": "313_750_ZipLink"
+                        },
+                        {
+                            "usa_udownloaders_total": 12,
+                            "network_id": "312_330_Nemont"
+                        },
+                        {
+                            "usa_udownloaders_total": 6,
+                            "network_id": "311_850_Cellcom"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "analysis_pass": "satellite",
+            "global": [
+                {
+                    "analysis_pass": "satellite",
+                    "udownloaders_total": 21443189,
+                    "udownloaders_satellite": 16482,
+                    "udownloaders_satellite_percentage": "0.08"
+                },
+                {
+                    "analysis_pass": "satellite",
+                    "uuploaders_total": 7471575,
+                    "uuploaders_satellite": 7294,
+                    "uuploaders_satellite_percentage": "0.10"
+                }
+            ],
+            "by_country": [
+                {
+                    "analysis_pass": "satellite",
+                    "bra_udownloaders_total": 611014,
+                    "bra_udownloaders_satellite": 126,
+                    "bra_udownloaders_satellite_percentage": "0.02"
+                },
+                {
+                    "analysis_pass": "satellite",
+                    "can_udownloaders_total": 439965,
+                    "can_udownloaders_satellite": 590,
+                    "can_udownloaders_satellite_percentage": "0.13"
+                },
+                {
+                    "analysis_pass": "satellite",
+                    "chn_udownloaders_total": 392496,
+                    "chn_udownloaders_satellite": 0,
+                    "chn_udownloaders_satellite_percentage": "0.00"
+                },
+                {
+                    "analysis_pass": "satellite",
+                    "deu_udownloaders_total": 379771,
+                    "deu_udownloaders_satellite": 304,
+                    "deu_udownloaders_satellite_percentage": "0.08"
+                },
+                {
+                    "analysis_pass": "satellite",
+                    "esp_udownloaders_total": 243597,
+                    "esp_udownloaders_satellite": 203,
+                    "esp_udownloaders_satellite_percentage": "0.08"
+                },
+                {
+                    "analysis_pass": "satellite",
+                    "fra_udownloaders_total": 503969,
+                    "fra_udownloaders_satellite": 845,
+                    "fra_udownloaders_satellite_percentage": "0.17"
+                },
+                {
+                    "analysis_pass": "satellite",
+                    "hkg_udownloaders_total": 73447,
+                    "hkg_udownloaders_satellite": 44,
+                    "hkg_udownloaders_satellite_percentage": "0.06"
+                },
+                {
+                    "analysis_pass": "satellite",
+                    "jpn_udownloaders_total": 143147,
+                    "jpn_udownloaders_satellite": 37,
+                    "jpn_udownloaders_satellite_percentage": "0.03"
+                },
+                {
+                    "analysis_pass": "satellite",
+                    "kor_udownloaders_total": 573439,
+                    "kor_udownloaders_satellite": 0,
+                    "kor_udownloaders_satellite_percentage": "0.00"
+                },
+                {
+                    "analysis_pass": "satellite",
+                    "mex_udownloaders_total": 172675,
+                    "mex_udownloaders_satellite": 424,
+                    "mex_udownloaders_satellite_percentage": "0.25"
+                },
+                {
+                    "analysis_pass": "satellite",
+                    "nld_udownloaders_total": 548530,
+                    "nld_udownloaders_satellite": 72,
+                    "nld_udownloaders_satellite_percentage": "0.01"
+                },
+                {
+                    "analysis_pass": "satellite",
+                    "rus_udownloaders_total": 4691666,
+                    "rus_udownloaders_satellite": 303,
+                    "rus_udownloaders_satellite_percentage": "0.01"
+                },
+                {
+                    "analysis_pass": "satellite",
+                    "swe_udownloaders_total": 137866,
+                    "swe_udownloaders_satellite": 0,
+                    "swe_udownloaders_satellite_percentage": "0.00"
+                },
+                {
+                    "analysis_pass": "satellite",
+                    "tur_udownloaders_total": 423401,
+                    "tur_udownloaders_satellite": 26,
+                    "tur_udownloaders_satellite_percentage": "0.01"
+                },
+                {
+                    "analysis_pass": "satellite",
+                    "ukr_udownloaders_total": 593238,
+                    "ukr_udownloaders_satellite": 2549,
+                    "ukr_udownloaders_satellite_percentage": "0.43"
+                },
+                {
+                    "analysis_pass": "satellite",
+                    "usa_udownloaders_total": 1523696,
+                    "usa_udownloaders_satellite": 2750,
+                    "usa_udownloaders_satellite_percentage": "0.18"
+                }
+            ]
+        }
+    ]
+}

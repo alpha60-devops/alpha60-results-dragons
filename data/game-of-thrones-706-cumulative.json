@@ -1,0 +1,499 @@
+{
+    "collection_name": "Game of Thrones",
+    "collection_id": "706",
+    "collection_key": "game-of-thrones-706",
+    "collection_notes": "",
+    "data_version": "2025-09-22",
+    "data_btiha_sort": 1,
+    "ip_geolocation_version": "6:1777968300",
+    "sample_duration": "2017-08-21-to-2017-09-24",
+    "sample_days": 35,
+    "sample_year_start": 2017,
+    "sample_year_end": 2017,
+    "sample_day_year_start": 233,
+    "sample_day_year_end": 267,
+    "collection_cumulative": {
+        "btiha": {
+            "btiha_size": 127,
+            "downloaders_total": 11286680,
+            "uploaders_total": 3946947,
+            "anomaly_total": 23471,
+            "anomaly_percentage": "0.21"
+        },
+        "unique_btiha": {
+            "btiha_size": 112,
+            "udownloaders_total": 8882240,
+            "uuploaders_total": 3448001,
+            "anomaly_total": 20078,
+            "anomaly_percentage": "0.23"
+        }
+    },
+    "data_transfer": {
+        "downloader_transfer_units": "terabyte",
+        "downloader_transfer_size": 23122.41749952891,
+        "downloader_transfer_price_1_name": "CloudFront-1-year",
+        "downloader_transfer_price_1_per_gigabyte_cost": 0.005,
+        "downloader_transfer_price_1_USD": 283612.08749764453,
+        "uploader_transfer_units": "terabyte",
+        "uploader_transfer_size": 9103.725907263954,
+        "uploader_transfer_price_1_name": "CloudFront-1-year",
+        "uploader_transfer_price_1_per_gigabyte_cost": 0.005,
+        "uploader_transfer_price_1_USD": 213518.62953631976
+    },
+    "media_codecs_resolution": [
+        {
+            "number": 1,
+            "name": "1080",
+            "udownloaders_total": 3261833,
+            "total_percentage_udownloaders": "36.72",
+            "total_percentage_bytes": "64.26"
+        },
+        {
+            "number": 2,
+            "name": "sd",
+            "udownloaders_total": 3086271,
+            "total_percentage_udownloaders": "34.75",
+            "total_percentage_bytes": "15.54"
+        },
+        {
+            "number": 3,
+            "name": "720",
+            "udownloaders_total": 2530188,
+            "total_percentage_udownloaders": "28.49",
+            "total_percentage_bytes": "20.16"
+        },
+        {
+            "number": 4,
+            "name": "2160",
+            "udownloaders_total": 3948,
+            "total_percentage_udownloaders": "0.04",
+            "total_percentage_bytes": "0.04"
+        }
+    ],
+    "geo_slices_4_cahill_keyes_quadrant_udownloaders": [
+        {
+            "number": 1,
+            "name": "Pacifica America",
+            "udownloaders_slice": 319569,
+            "slice_percentage_udownloaders": "3.60"
+        },
+        {
+            "number": 2,
+            "name": "Americas",
+            "udownloaders_slice": 1688548,
+            "slice_percentage_udownloaders": "19.01"
+        },
+        {
+            "number": 3,
+            "name": "Afro Eur Asia",
+            "udownloaders_slice": 4277936,
+            "slice_percentage_udownloaders": "48.16"
+        },
+        {
+            "number": 4,
+            "name": "Asia Pacifica",
+            "udownloaders_slice": 2596187,
+            "slice_percentage_udownloaders": "29.23"
+        }
+    ],
+    "geo_slices_continental_udownloaders": [
+        {
+            "number": 1,
+            "name": "Europe",
+            "udownloaders_slice": 2756265,
+            "slice_percentage_udownloaders": "31.03"
+        },
+        {
+            "number": 2,
+            "name": "Asia",
+            "udownloaders_slice": 2487544,
+            "slice_percentage_udownloaders": "28.01"
+        },
+        {
+            "number": 3,
+            "name": "Americas",
+            "udownloaders_slice": 1670658,
+            "slice_percentage_udownloaders": "18.81"
+        },
+        {
+            "number": 4,
+            "name": "Africa",
+            "udownloaders_slice": 527107,
+            "slice_percentage_udownloaders": "5.93"
+        },
+        {
+            "number": 5,
+            "name": "Oceania",
+            "udownloaders_slice": 342553,
+            "slice_percentage_udownloaders": "3.86"
+        },
+        {
+            "number": 6,
+            "name": "",
+            "udownloaders_slice": 39102,
+            "slice_percentage_udownloaders": "0.44"
+        },
+        {
+            "number": 7,
+            "name": "Unknown or Legendary",
+            "udownloaders_slice": 6267,
+            "slice_percentage_udownloaders": "0.07"
+        }
+    ],
+    "geo_country_top_10_downloaders": [
+        {
+            "number": 1,
+            "country_code": "IND",
+            "country_name": "India",
+            "total_percentage_upeers": "8.29",
+            "upeers_total": 736428
+        },
+        {
+            "number": 2,
+            "country_code": "BRA",
+            "country_name": "Brazil",
+            "total_percentage_upeers": "6.35",
+            "upeers_total": 564107
+        },
+        {
+            "number": 3,
+            "country_code": "RUS",
+            "country_name": "Russian Federation",
+            "total_percentage_upeers": "6.34",
+            "upeers_total": 563427
+        },
+        {
+            "number": 4,
+            "country_code": "USA",
+            "country_name": "United States of America",
+            "total_percentage_upeers": "6.30",
+            "upeers_total": 559826
+        },
+        {
+            "number": 5,
+            "country_code": "AUS",
+            "country_name": "Australia",
+            "total_percentage_upeers": "3.22",
+            "upeers_total": 286368
+        },
+        {
+            "number": 6,
+            "country_code": "CHN",
+            "country_name": "China",
+            "total_percentage_upeers": "3.22",
+            "upeers_total": 285816
+        },
+        {
+            "number": 7,
+            "country_code": "GBR",
+            "country_name": "United Kingdom of Great Britain and Northern Ireland",
+            "total_percentage_upeers": "3.14",
+            "upeers_total": 278747
+        },
+        {
+            "number": 8,
+            "country_code": "KOR",
+            "country_name": "Korea, Republic of",
+            "total_percentage_upeers": "2.82",
+            "upeers_total": 250805
+        },
+        {
+            "number": 9,
+            "country_code": "PHL",
+            "country_name": "Philippines",
+            "total_percentage_upeers": "2.52",
+            "upeers_total": 223495
+        },
+        {
+            "number": 10,
+            "country_code": "NLD",
+            "country_name": "Netherlands, Kingdom of the",
+            "total_percentage_upeers": "2.23",
+            "upeers_total": 198440
+        }
+    ],
+    "geo_country_top_10_uploaders": [
+        {
+            "number": 1,
+            "country_code": "RUS",
+            "country_name": "Russian Federation",
+            "total_percentage_upeers": "7.88",
+            "upeers_total": 271777
+        },
+        {
+            "number": 2,
+            "country_code": "BRA",
+            "country_name": "Brazil",
+            "total_percentage_upeers": "7.27",
+            "upeers_total": 250821
+        },
+        {
+            "number": 3,
+            "country_code": "IND",
+            "country_name": "India",
+            "total_percentage_upeers": "6.89",
+            "upeers_total": 237620
+        },
+        {
+            "number": 4,
+            "country_code": "USA",
+            "country_name": "United States of America",
+            "total_percentage_upeers": "6.63",
+            "upeers_total": 228452
+        },
+        {
+            "number": 5,
+            "country_code": "AUS",
+            "country_name": "Australia",
+            "total_percentage_upeers": "3.42",
+            "upeers_total": 117985
+        },
+        {
+            "number": 6,
+            "country_code": "GBR",
+            "country_name": "United Kingdom of Great Britain and Northern Ireland",
+            "total_percentage_upeers": "3.17",
+            "upeers_total": 109247
+        },
+        {
+            "number": 7,
+            "country_code": "KOR",
+            "country_name": "Korea, Republic of",
+            "total_percentage_upeers": "2.96",
+            "upeers_total": 102117
+        },
+        {
+            "number": 8,
+            "country_code": "PHL",
+            "country_name": "Philippines",
+            "total_percentage_upeers": "2.57",
+            "upeers_total": 88762
+        },
+        {
+            "number": 9,
+            "country_code": "GRC",
+            "country_name": "Greece",
+            "total_percentage_upeers": "2.38",
+            "upeers_total": 82064
+        },
+        {
+            "number": 10,
+            "country_code": "FRA",
+            "country_name": "France",
+            "total_percentage_upeers": "2.36",
+            "upeers_total": 81467
+        }
+    ],
+    "geo_country_region_city_top_30_udownloaders": [
+        {
+            "number": 1,
+            "country_code": "GBR",
+            "country_name": "United Kingdom of Great Britain and Northern Ireland, 2643743, London",
+            "total_percentage_upeers": "2.13",
+            "upeers_total": 188783
+        },
+        {
+            "number": 2,
+            "country_code": "IND",
+            "country_name": "India, 1275339, Mumbai",
+            "total_percentage_upeers": "1.67",
+            "upeers_total": 148610
+        },
+        {
+            "number": 3,
+            "country_code": "KOR",
+            "country_name": "Korea, Republic of, 1835848, Seoul",
+            "total_percentage_upeers": "1.49",
+            "upeers_total": 132416
+        },
+        {
+            "number": 4,
+            "country_code": "BRA",
+            "country_name": "Brazil, 3448439, São Paulo",
+            "total_percentage_upeers": "1.25",
+            "upeers_total": 110892
+        },
+        {
+            "number": 5,
+            "country_code": "PHL",
+            "country_name": "Philippines, 1692192, Quezon City",
+            "total_percentage_upeers": "1.14",
+            "upeers_total": 101442
+        },
+        {
+            "number": 6,
+            "country_code": "AUS",
+            "country_name": "Australia, 2147714, Sydney",
+            "total_percentage_upeers": "0.99",
+            "upeers_total": 87908
+        },
+        {
+            "number": 7,
+            "country_code": "RUS",
+            "country_name": "Russian Federation, 524901, Moscow",
+            "total_percentage_upeers": "0.88",
+            "upeers_total": 78343
+        },
+        {
+            "number": 8,
+            "country_code": "GRC",
+            "country_name": "Greece, 264371, Athens",
+            "total_percentage_upeers": "0.85",
+            "upeers_total": 75459
+        },
+        {
+            "number": 9,
+            "country_code": "AUS",
+            "country_name": "Australia, 2158177, Melbourne",
+            "total_percentage_upeers": "0.83",
+            "upeers_total": 73586
+        },
+        {
+            "number": 10,
+            "country_code": "SAU",
+            "country_name": "Saudi Arabia, 108410, Riyadh",
+            "total_percentage_upeers": "0.83",
+            "upeers_total": 73376
+        },
+        {
+            "number": 11,
+            "country_code": "USA",
+            "country_name": "United States of America, 4744870, Ashburn",
+            "total_percentage_upeers": "0.81",
+            "upeers_total": 72377
+        },
+        {
+            "number": 12,
+            "country_code": "IND",
+            "country_name": "India, 1273294, Delhi",
+            "total_percentage_upeers": "0.73",
+            "upeers_total": 64755
+        },
+        {
+            "number": 13,
+            "country_code": "FRA",
+            "country_name": "France, 2988507, Paris",
+            "total_percentage_upeers": "0.73",
+            "upeers_total": 64657
+        },
+        {
+            "number": 14,
+            "country_code": "POL",
+            "country_name": "Poland, 756135, Warsaw",
+            "total_percentage_upeers": "0.64",
+            "upeers_total": 57068
+        },
+        {
+            "number": 15,
+            "country_code": "NLD",
+            "country_name": "Netherlands, Kingdom of the, 2759794, Amsterdam",
+            "total_percentage_upeers": "0.53",
+            "upeers_total": 46775
+        },
+        {
+            "number": 16,
+            "country_code": "RUS",
+            "country_name": "Russian Federation, 498817, Saint Petersburg",
+            "total_percentage_upeers": "0.52",
+            "upeers_total": 45748
+        },
+        {
+            "number": 17,
+            "country_code": "CHN",
+            "country_name": "China, 1796236, Shanghai",
+            "total_percentage_upeers": "0.51",
+            "upeers_total": 45391
+        },
+        {
+            "number": 18,
+            "country_code": "IRL",
+            "country_name": "Ireland, 2964574, Dublin",
+            "total_percentage_upeers": "0.51",
+            "upeers_total": 45304
+        },
+        {
+            "number": 19,
+            "country_code": "IND",
+            "country_name": "India, 1275004, Kolkata",
+            "total_percentage_upeers": "0.51",
+            "upeers_total": 45136
+        },
+        {
+            "number": 20,
+            "country_code": "HRV",
+            "country_name": "Croatia, 3186886, Zagreb",
+            "total_percentage_upeers": "0.49",
+            "upeers_total": 43873
+        },
+        {
+            "number": 21,
+            "country_code": "PAK",
+            "country_name": "Pakistan, 1174872, Karachi",
+            "total_percentage_upeers": "0.49",
+            "upeers_total": 43593
+        },
+        {
+            "number": 22,
+            "country_code": "SWE",
+            "country_name": "Sweden, 2673730, Stockholm",
+            "total_percentage_upeers": "0.47",
+            "upeers_total": 41347
+        },
+        {
+            "number": 23,
+            "country_code": "IND",
+            "country_name": "India, 1264733, Lucknow",
+            "total_percentage_upeers": "0.45",
+            "upeers_total": 39927
+        },
+        {
+            "number": 24,
+            "country_code": "IND",
+            "country_name": "India, 1264527, Chennai",
+            "total_percentage_upeers": "0.45",
+            "upeers_total": 39785
+        },
+        {
+            "number": 25,
+            "country_code": "AUS",
+            "country_name": "Australia, 2174003, Brisbane",
+            "total_percentage_upeers": "0.45",
+            "upeers_total": 39588
+        },
+        {
+            "number": 26,
+            "country_code": "CHN",
+            "country_name": "China, 1795565, Shenzhen",
+            "total_percentage_upeers": "0.42",
+            "upeers_total": 37694
+        },
+        {
+            "number": 27,
+            "country_code": "BRA",
+            "country_name": "Brazil, 3451190, Rio de Janeiro",
+            "total_percentage_upeers": "0.40",
+            "upeers_total": 35436
+        },
+        {
+            "number": 28,
+            "country_code": "ZAF",
+            "country_name": "South Africa, 3369157, Cape Town",
+            "total_percentage_upeers": "0.39",
+            "upeers_total": 35078
+        },
+        {
+            "number": 29,
+            "country_code": "IND",
+            "country_name": "India, 1277333, Bengaluru",
+            "total_percentage_upeers": "0.39",
+            "upeers_total": 34668
+        },
+        {
+            "number": 30,
+            "country_code": "ZAF",
+            "country_name": "South Africa, 993800, Johannesburg",
+            "total_percentage_upeers": "0.39",
+            "upeers_total": 34398
+        }
+    ]
+}
