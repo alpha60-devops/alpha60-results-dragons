@@ -6,12 +6,12 @@
     "data_version": "2025-09-22",
     "data_btiha_sort": 1,
     "ip_geolocation_version": "6:1777968300",
-    "sample_duration": "2026-02-23-to-2026-06-08",
-    "sample_days": 106,
+    "sample_duration": "2026-02-23-to-2026-06-14",
+    "sample_days": 112,
     "sample_year_start": 2026,
     "sample_year_end": 2026,
     "sample_day_year_start": 54,
-    "sample_day_year_end": 159,    
+    "sample_day_year_end": 165,
     "collection_week": [
         {
             "number": "week-00001",
@@ -106,8 +106,8 @@
         {
             "number": "week-00016",
             "btiha_size": 262,
-            "udownloaders_total": 27975924,
-            "uuploaders_total": 2271663
+            "udownloaders_total": 29179402,
+            "uuploaders_total": 2333269
         }
     ],
     "collection_week_by_btiha": [
@@ -54767,8 +54767,8 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 994603,
-                "uuploaders": 385280
+                "udownloaders": 1011561,
+                "uuploaders": 393498
             },
             {
                 "id": 1360,
@@ -54781,8 +54781,8 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 625356,
-                "uuploaders": 113965
+                "udownloaders": 646540,
+                "uuploaders": 115445
             },
             {
                 "id": 1353,
@@ -54795,8 +54795,8 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 600468,
-                "uuploaders": 198493
+                "udownloaders": 621021,
+                "uuploaders": 203984
             },
             {
                 "id": 1350,
@@ -54809,8 +54809,8 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 464264,
-                "uuploaders": 142274
+                "udownloaders": 476984,
+                "uuploaders": 146296
             },
             {
                 "id": 1364,
@@ -54823,8 +54823,8 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 438456,
-                "uuploaders": 102538
+                "udownloaders": 450969,
+                "uuploaders": 102630
             },
             {
                 "id": 1358,
@@ -54837,8 +54837,8 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 423718,
-                "uuploaders": 73960
+                "udownloaders": 434538,
+                "uuploaders": 74833
             },
             {
                 "id": 1356,
@@ -54851,22 +54851,8 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 377060,
-                "uuploaders": 49894
-            },
-            {
-                "id": 1344,
-                "name": "multi-btih-1-2-x-A Knight of the Seven Kingdoms (Season 1) DV HDR10 WEB-DL 2160p",
-                "btih": "608c304b608ed6238f33360fc0f8126b4c2c488f",
-                "resolution": "2160",
-                "encoding": "none",
-                "gigabytes": 29.631637111,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 357973,
-                "uuploaders": 37775
+                "udownloaders": 389961,
+                "uuploaders": 50221
             },
             {
                 "id": 1362,
@@ -54879,8 +54865,22 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 357598,
-                "uuploaders": 30095
+                "udownloaders": 370283,
+                "uuploaders": 30449
+            },
+            {
+                "id": 1344,
+                "name": "multi-btih-1-2-x-A Knight of the Seven Kingdoms (Season 1) DV HDR10 WEB-DL 2160p",
+                "btih": "608c304b608ed6238f33360fc0f8126b4c2c488f",
+                "resolution": "2160",
+                "encoding": "none",
+                "gigabytes": 29.631637111,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 368016,
+                "uuploaders": 38178
             },
             {
                 "id": 169,
@@ -54893,8 +54893,8 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 340582,
-                "uuploaders": 956
+                "udownloaders": 351182,
+                "uuploaders": 967
             },
             {
                 "id": 29,
@@ -54907,64 +54907,8 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 277378,
-                "uuploaders": 65964
-            },
-            {
-                "id": 1355,
-                "name": "multi-btih-12-2-x-A.Knight.of.the.Seven.Kingdoms.S01E06.480p.x264-mSD.mkv_[480p]_[YTSTV.hair]",
-                "btih": "487c31bdd9bcbb4983495a3ed9e1ce9e2a3ca69b",
-                "resolution": "sd",
-                "encoding": "264",
-                "gigabytes": 0.22646748,
-                "creation": "2026-02-23T16:15:23.000000000Z,YTS TV - http://ytstv.lol,Torrent Downloaded from => https://ytstv.hair",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 274265,
-                "uuploaders": 21215
-            },
-            {
-                "id": 1352,
-                "name": "multi-btih-9-2-x-A.Knight.of.the.Seven.Kingdoms.S01.LF",
-                "btih": "7d5b53b9515f5b8bb104039f165f0266fcc95cad",
-                "resolution": "sd",
-                "encoding": "none",
-                "gigabytes": 3.111755826,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 272225,
-                "uuploaders": 18337
-            },
-            {
-                "id": 1359,
-                "name": "multi-btih-16-2-x-[rutor.is]A.Knight.of.the.Seven.Kingdoms.HDrS.Series",
-                "btih": "2f58fe14c12f2c7e81f1107bcdc2d396e7c96420",
-                "resolution": "sd",
-                "encoding": "none",
-                "gigabytes": 1.272401974,
-                "creation": "2026-02-28T17:41:22.000000000Z,uTorrent/3320,http://rutor.is/torrent/1074863",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 267670,
-                "uuploaders": 4788
-            },
-            {
-                "id": 1346,
-                "name": "multi-btih-3-2-x-A Knight of the Seven Kingdoms S01E06 The Morrow 720p AMZN WEB-DL DDP5 1 H 264-NTb[EZTVx.to].mkv",
-                "btih": "22acd218c4e66ac51c640f1e2982a0d5e20215d1",
-                "resolution": "720",
-                "encoding": "264",
-                "gigabytes": 0.827250218,
-                "creation": "2026-02-23T03:32:03.000000000Z,EZTV,Visit us: https://EZTVX.to/ (eztvstatus.org, eztv.re, eztv.li, eztv.ag, eztv.it, eztv.ch)",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 267377,
-                "uuploaders": 31256
+                "udownloaders": 288559,
+                "uuploaders": 68973
             },
             {
                 "id": 1348,
@@ -54977,8 +54921,64 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 261968,
-                "uuploaders": 8391
+                "udownloaders": 288508,
+                "uuploaders": 8499
+            },
+            {
+                "id": 1359,
+                "name": "multi-btih-16-2-x-[rutor.is]A.Knight.of.the.Seven.Kingdoms.HDrS.Series",
+                "btih": "2f58fe14c12f2c7e81f1107bcdc2d396e7c96420",
+                "resolution": "sd",
+                "encoding": "none",
+                "gigabytes": 1.272401974,
+                "creation": "2026-02-28T17:41:22.000000000Z,uTorrent/3320,http://rutor.is/torrent/1074863",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 282463,
+                "uuploaders": 4997
+            },
+            {
+                "id": 1352,
+                "name": "multi-btih-9-2-x-A.Knight.of.the.Seven.Kingdoms.S01.LF",
+                "btih": "7d5b53b9515f5b8bb104039f165f0266fcc95cad",
+                "resolution": "sd",
+                "encoding": "none",
+                "gigabytes": 3.111755826,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 280477,
+                "uuploaders": 18743
+            },
+            {
+                "id": 1355,
+                "name": "multi-btih-12-2-x-A.Knight.of.the.Seven.Kingdoms.S01E06.480p.x264-mSD.mkv_[480p]_[YTSTV.hair]",
+                "btih": "487c31bdd9bcbb4983495a3ed9e1ce9e2a3ca69b",
+                "resolution": "sd",
+                "encoding": "264",
+                "gigabytes": 0.22646748,
+                "creation": "2026-02-23T16:15:23.000000000Z,YTS TV - http://ytstv.lol,Torrent Downloaded from => https://ytstv.hair",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 279073,
+                "uuploaders": 21574
+            },
+            {
+                "id": 1346,
+                "name": "multi-btih-3-2-x-A Knight of the Seven Kingdoms S01E06 The Morrow 720p AMZN WEB-DL DDP5 1 H 264-NTb[EZTVx.to].mkv",
+                "btih": "22acd218c4e66ac51c640f1e2982a0d5e20215d1",
+                "resolution": "720",
+                "encoding": "264",
+                "gigabytes": 0.827250218,
+                "creation": "2026-02-23T03:32:03.000000000Z,EZTV,Visit us: https://EZTVX.to/ (eztvstatus.org, eztv.re, eztv.li, eztv.ag, eztv.it, eztv.ch)",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 275547,
+                "uuploaders": 31585
             },
             {
                 "id": 123,
@@ -54991,22 +54991,8 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 259356,
-                "uuploaders": 32908
-            },
-            {
-                "id": 1347,
-                "name": "multi-btih-4-2-x-A Knight of the Seven Kingdoms S01E06 The Morrow 720p HMAX WEB-DL DDP5 1 H 264-NTb[EZTVx.to].mkv",
-                "btih": "9970fb9db844cd90399ea94e50d9da2dc460c16f",
-                "resolution": "720",
-                "encoding": "264",
-                "gigabytes": 0.690934123,
-                "creation": "2026-02-23T03:30:13.000000000Z,EZTV,Visit us: https://EZTVX.to/ (eztvstatus.org, eztv.re, eztv.li, eztv.ag, eztv.it, eztv.ch)",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 257326,
-                "uuploaders": 5058
+                "udownloaders": 268915,
+                "uuploaders": 33699
             },
             {
                 "id": 180,
@@ -55019,8 +55005,22 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 255703,
-                "uuploaders": 38068
+                "udownloaders": 268881,
+                "uuploaders": 38672
+            },
+            {
+                "id": 1347,
+                "name": "multi-btih-4-2-x-A Knight of the Seven Kingdoms S01E06 The Morrow 720p HMAX WEB-DL DDP5 1 H 264-NTb[EZTVx.to].mkv",
+                "btih": "9970fb9db844cd90399ea94e50d9da2dc460c16f",
+                "resolution": "720",
+                "encoding": "264",
+                "gigabytes": 0.690934123,
+                "creation": "2026-02-23T03:30:13.000000000Z,EZTV,Visit us: https://EZTVX.to/ (eztvstatus.org, eztv.re, eztv.li, eztv.ag, eztv.it, eztv.ch)",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 268685,
+                "uuploaders": 5246
             },
             {
                 "id": 1345,
@@ -55033,36 +55033,8 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 253763,
-                "uuploaders": 10972
-            },
-            {
-                "id": 1349,
-                "name": "multi-btih-6-2-x-A Knight of the Seven Kingdoms.S01.WEB-DLRip.TVOЁ",
-                "btih": "52af1cfbaae6bb10a32bc4c7be384a97ed624ef2",
-                "resolution": "sd",
-                "encoding": "none",
-                "gigabytes": 2.925213696,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 249130,
-                "uuploaders": 13850
-            },
-            {
-                "id": 1351,
-                "name": "multi-btih-8-2-x-A.Knight.of.the.Seven.Kingdoms.S01.2026.WEB-DLRip-AVC.x264.seleZen",
-                "btih": "fe2697a9e9554ab3817b165ddf1a5d889be74b64",
-                "resolution": "sd",
-                "encoding": "264",
-                "gigabytes": 3.704544202,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 239443,
-                "uuploaders": 24827
+                "udownloaders": 261786,
+                "uuploaders": 11136
             },
             {
                 "id": 1361,
@@ -55075,8 +55047,36 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 239297,
-                "uuploaders": 13330
+                "udownloaders": 259709,
+                "uuploaders": 13529
+            },
+            {
+                "id": 1349,
+                "name": "multi-btih-6-2-x-A Knight of the Seven Kingdoms.S01.WEB-DLRip.TVOЁ",
+                "btih": "52af1cfbaae6bb10a32bc4c7be384a97ed624ef2",
+                "resolution": "sd",
+                "encoding": "none",
+                "gigabytes": 2.925213696,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 258202,
+                "uuploaders": 13896
+            },
+            {
+                "id": 1351,
+                "name": "multi-btih-8-2-x-A.Knight.of.the.Seven.Kingdoms.S01.2026.WEB-DLRip-AVC.x264.seleZen",
+                "btih": "fe2697a9e9554ab3817b165ddf1a5d889be74b64",
+                "resolution": "sd",
+                "encoding": "264",
+                "gigabytes": 3.704544202,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 248854,
+                "uuploaders": 24991
             },
             {
                 "id": 1357,
@@ -55089,8 +55089,8 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 235254,
-                "uuploaders": 5894
+                "udownloaders": 240405,
+                "uuploaders": 5971
             },
             {
                 "id": 264,
@@ -55103,8 +55103,8 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 235103,
-                "uuploaders": 36287
+                "udownloaders": 238090,
+                "uuploaders": 36488
             },
             {
                 "id": 155,
@@ -55117,8 +55117,8 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 221861,
-                "uuploaders": 47994
+                "udownloaders": 235888,
+                "uuploaders": 51137
             },
             {
                 "id": 257,
@@ -55131,8 +55131,8 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 218375,
-                "uuploaders": 34793
+                "udownloaders": 225167,
+                "uuploaders": 34812
             },
             {
                 "id": 137,
@@ -55145,78 +55145,8 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 213849,
-                "uuploaders": 8647
-            },
-            {
-                "id": 177,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.1080p.rus.LostFilm.TV.mkv",
-                "btih": "b1955693934ffb21adc4f73332ee55ba5825f083",
-                "resolution": "1080",
-                "encoding": "none",
-                "gigabytes": 1.797504961,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 204195,
-                "uuploaders": 14151
-            },
-            {
-                "id": 203,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.FiNAL.MULTi.1080p.HMAX.WEB.H265-THESYNDiCATE.mkv",
-                "btih": "9fd0e50b1034b467c297553b8fa9f2de076fe07d",
-                "resolution": "1080",
-                "encoding": "265",
-                "gigabytes": 0.887857384,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 202732,
-                "uuploaders": 23112
-            },
-            {
-                "id": 18,
-                "name": "[rutor.is]Rycar.Semi.Korolevst.S01.2026.WEB-DLRip-AVC.KPK",
-                "btih": "8e1f10b659d9bea826fc173023604e55a5c9f6dd",
-                "resolution": "sd",
-                "encoding": "none",
-                "gigabytes": 0.988316624,
-                "creation": "2026-02-28T06:32:12.000000000Z,uTorrent/3130,http://rutor.is/torrent/1074709",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 199636,
-                "uuploaders": 3347
-            },
-            {
-                "id": 282,
-                "name": "【高清剧集网发布 www.DDHDTV.com】七王国的骑士.第一季[HDR+杜比视界双版本][全6集][中文字幕+特效字幕].2160p.HBOMax.WEB-DL.DDP.5.1.Atmos.DV.HDR.H.265-BlackTV",
-                "btih": "77abe5959bc50d55764d9a9c460dcac24fb0924d",
-                "resolution": "2160",
-                "encoding": "265",
-                "gigabytes": 30.235179646,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 197994,
-                "uuploaders": 4170
-            },
-            {
-                "id": 141,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01.1080p.x265-ELiTE",
-                "btih": "670652dfc0cb63b2e28f424b64cd63ac4f4840a4",
-                "resolution": "1080",
-                "encoding": "265",
-                "gigabytes": 3.252753414,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 195498,
-                "uuploaders": 36605
+                "udownloaders": 221813,
+                "uuploaders": 8942
             },
             {
                 "id": 71,
@@ -55229,8 +55159,78 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 191508,
-                "uuploaders": 447
+                "udownloaders": 211352,
+                "uuploaders": 468
+            },
+            {
+                "id": 177,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.1080p.rus.LostFilm.TV.mkv",
+                "btih": "b1955693934ffb21adc4f73332ee55ba5825f083",
+                "resolution": "1080",
+                "encoding": "none",
+                "gigabytes": 1.797504961,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 210465,
+                "uuploaders": 14456
+            },
+            {
+                "id": 203,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.FiNAL.MULTi.1080p.HMAX.WEB.H265-THESYNDiCATE.mkv",
+                "btih": "9fd0e50b1034b467c297553b8fa9f2de076fe07d",
+                "resolution": "1080",
+                "encoding": "265",
+                "gigabytes": 0.887857384,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 208676,
+                "uuploaders": 23557
+            },
+            {
+                "id": 18,
+                "name": "[rutor.is]Rycar.Semi.Korolevst.S01.2026.WEB-DLRip-AVC.KPK",
+                "btih": "8e1f10b659d9bea826fc173023604e55a5c9f6dd",
+                "resolution": "sd",
+                "encoding": "none",
+                "gigabytes": 0.988316624,
+                "creation": "2026-02-28T06:32:12.000000000Z,uTorrent/3130,http://rutor.is/torrent/1074709",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 204662,
+                "uuploaders": 3518
+            },
+            {
+                "id": 141,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01.1080p.x265-ELiTE",
+                "btih": "670652dfc0cb63b2e28f424b64cd63ac4f4840a4",
+                "resolution": "1080",
+                "encoding": "265",
+                "gigabytes": 3.252753414,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 204452,
+                "uuploaders": 38589
+            },
+            {
+                "id": 282,
+                "name": "【高清剧集网发布 www.DDHDTV.com】七王国的骑士.第一季[HDR+杜比视界双版本][全6集][中文字幕+特效字幕].2160p.HBOMax.WEB-DL.DDP.5.1.Atmos.DV.HDR.H.265-BlackTV",
+                "btih": "77abe5959bc50d55764d9a9c460dcac24fb0924d",
+                "resolution": "2160",
+                "encoding": "265",
+                "gigabytes": 30.235179646,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 203706,
+                "uuploaders": 4604
             },
             {
                 "id": 1343,
@@ -55243,36 +55243,8 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 190948,
-                "uuploaders": 718
-            },
-            {
-                "id": 1363,
-                "name": "multi-btih-20-2-x-[rutor.is]A.Knight.of.the.Seven.Kingdoms.ukr.Series",
-                "btih": "9108e20fed4ecbb91a0f690b3d5f1f114fd516fb",
-                "resolution": "sd",
-                "encoding": "none",
-                "gigabytes": 1.183425635,
-                "creation": "2026-02-28T17:42:21.000000000Z,uTorrent/3320,http://rutor.is/torrent/1074864",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 188966,
-                "uuploaders": 1667
-            },
-            {
-                "id": 132,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01.1080p.AMZN.WEB-DL.H.264",
-                "btih": "59f3688374984c0a702017625cee6793a1aa9e1c",
-                "resolution": "1080",
-                "encoding": "264",
-                "gigabytes": 20.393154721,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 187975,
-                "uuploaders": 13299
+                "udownloaders": 197835,
+                "uuploaders": 760
             },
             {
                 "id": 207,
@@ -55285,92 +55257,36 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 186411,
-                "uuploaders": 32429
+                "udownloaders": 196165,
+                "uuploaders": 33115
             },
             {
-                "id": 74,
-                "name": "A Knight of the Seven Kingdoms S01 [DUB] [Dragon Money Studio] WEB-DLRip",
-                "btih": "46b8e0ff885c73355b2b926fc242a7ec81a36129",
+                "id": 1363,
+                "name": "multi-btih-20-2-x-[rutor.is]A.Knight.of.the.Seven.Kingdoms.ukr.Series",
+                "btih": "9108e20fed4ecbb91a0f690b3d5f1f114fd516fb",
                 "resolution": "sd",
                 "encoding": "none",
-                "gigabytes": 3.153754112,
-                "creation": "1970-01-01T00:00:00.000000000Z",
+                "gigabytes": 1.183425635,
+                "creation": "2026-02-28T17:42:21.000000000Z,uTorrent/3320,http://rutor.is/torrent/1074864",
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 183071,
-                "uuploaders": 11988
+                "udownloaders": 195985,
+                "uuploaders": 1697
             },
             {
-                "id": 22,
-                "name": "A Knight of the Seven Kingdoms (2026) [tmdbid=224372]",
-                "btih": "03c4dbcb13bed24c1858e398058d3829050fbab1",
-                "resolution": "1080",
-                "encoding": "none",
-                "gigabytes": 1.167254446,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 178974,
-                "uuploaders": 318
-            },
-            {
-                "id": 185,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.2026.4K.HMAX.WEB-DL.DDP5.1.H.265-TURG[EZTVx.to].mkv",
-                "btih": "590e8d7de27e6464cc47fa9672db1214ec496b80",
-                "resolution": "sd",
-                "encoding": "265",
-                "gigabytes": 2.543328489,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 178938,
-                "uuploaders": 8435
-            },
-            {
-                "id": 283,
-                "name": "【高清剧集网发布 www.DDHDTV.com】七王国的骑士.第一季[HDR+杜比视界双版本][全6集][简繁英字幕].2160p.HBOMax.WEB-DL.DDP.5.1.Atmos.DoVi.HDR.H.265-BlackTV",
-                "btih": "2c0f1716786f7dca4a05575c12ac3efd3ad98030",
-                "resolution": "2160",
-                "encoding": "265",
-                "gigabytes": 22.291446145,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 178553,
-                "uuploaders": 11250
-            },
-            {
-                "id": 165,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01.MULTi.1080p.HMAX.WEB.H265-THESYNDiCATE",
-                "btih": "6450d08bcc995ca92fa0c34377aed58c8e408435",
-                "resolution": "1080",
-                "encoding": "265",
-                "gigabytes": 6.057947879,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 177435,
-                "uuploaders": 19330
-            },
-            {
-                "id": 284,
-                "name": "【高清剧集网发布 www.DDHDTV.com】七王国的骑士.第一季[全6集][简繁英字幕].1080p.AMZN.WEB-DL.DDP.5.1.Atmos.H.264-BlackTV",
-                "btih": "5a5d816826b4cc04fed7b7fa00eb69ebd21faf05",
+                "id": 132,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01.1080p.AMZN.WEB-DL.H.264",
+                "btih": "59f3688374984c0a702017625cee6793a1aa9e1c",
                 "resolution": "1080",
                 "encoding": "264",
-                "gigabytes": 13.302290884,
+                "gigabytes": 20.393154721,
                 "creation": "1970-01-01T00:00:00.000000000Z",
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 176351,
-                "uuploaders": 8107
+                "udownloaders": 195233,
+                "uuploaders": 13491
             },
             {
                 "id": 281,
@@ -55383,22 +55299,64 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 175094,
-                "uuploaders": 2621
+                "udownloaders": 193853,
+                "uuploaders": 2772
             },
             {
-                "id": 119,
-                "name": "A Knight Of The Seven Kingdoms Season 1 Mp4 1080p",
-                "btih": "f94450e60acdcc3909b9beac8dfa814833b08dc3",
-                "resolution": "1080",
-                "encoding": "none",
-                "gigabytes": 5.805624544,
+                "id": 185,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.2026.4K.HMAX.WEB-DL.DDP5.1.H.265-TURG[EZTVx.to].mkv",
+                "btih": "590e8d7de27e6464cc47fa9672db1214ec496b80",
+                "resolution": "sd",
+                "encoding": "265",
+                "gigabytes": 2.543328489,
                 "creation": "1970-01-01T00:00:00.000000000Z",
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 175064,
-                "uuploaders": 8532
+                "udownloaders": 189280,
+                "uuploaders": 8689
+            },
+            {
+                "id": 74,
+                "name": "A Knight of the Seven Kingdoms S01 [DUB] [Dragon Money Studio] WEB-DLRip",
+                "btih": "46b8e0ff885c73355b2b926fc242a7ec81a36129",
+                "resolution": "sd",
+                "encoding": "none",
+                "gigabytes": 3.153754112,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 188620,
+                "uuploaders": 12361
+            },
+            {
+                "id": 283,
+                "name": "【高清剧集网发布 www.DDHDTV.com】七王国的骑士.第一季[HDR+杜比视界双版本][全6集][简繁英字幕].2160p.HBOMax.WEB-DL.DDP.5.1.Atmos.DoVi.HDR.H.265-BlackTV",
+                "btih": "2c0f1716786f7dca4a05575c12ac3efd3ad98030",
+                "resolution": "2160",
+                "encoding": "265",
+                "gigabytes": 22.291446145,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 185961,
+                "uuploaders": 11923
+            },
+            {
+                "id": 165,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01.MULTi.1080p.HMAX.WEB.H265-THESYNDiCATE",
+                "btih": "6450d08bcc995ca92fa0c34377aed58c8e408435",
+                "resolution": "1080",
+                "encoding": "265",
+                "gigabytes": 6.057947879,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 184904,
+                "uuploaders": 19774
             },
             {
                 "id": 40,
@@ -55411,22 +55369,8 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 174866,
-                "uuploaders": 701
-            },
-            {
-                "id": 21,
-                "name": "[XTORRENTY.ORG] A.Knight.of.the.Seven.Kingdoms.2026.S01.MULTi.1080p.HMAX.WEB-DL.H.264.DD5.1-RX",
-                "btih": "fe93548e70a064a77461ef0982bde75550aef584",
-                "resolution": "1080",
-                "encoding": "264",
-                "gigabytes": 13.725241742,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 170987,
-                "uuploaders": 2154
+                "udownloaders": 184478,
+                "uuploaders": 780
             },
             {
                 "id": 263,
@@ -55439,50 +55383,64 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 169610,
-                "uuploaders": 8149
+                "udownloaders": 183249,
+                "uuploaders": 8923
             },
             {
-                "id": 171,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA.mkv",
-                "btih": "33877043b0143b956b6c39ac801c2a25b84c240c",
+                "id": 284,
+                "name": "【高清剧集网发布 www.DDHDTV.com】七王国的骑士.第一季[全6集][简繁英字幕].1080p.AMZN.WEB-DL.DDP.5.1.Atmos.H.264-BlackTV",
+                "btih": "5a5d816826b4cc04fed7b7fa00eb69ebd21faf05",
                 "resolution": "1080",
-                "encoding": "265",
-                "gigabytes": 0.451031139,
+                "encoding": "264",
+                "gigabytes": 13.302290884,
                 "creation": "1970-01-01T00:00:00.000000000Z",
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 167677,
-                "uuploaders": 2630
+                "udownloaders": 181556,
+                "uuploaders": 8704
             },
             {
-                "id": 23,
-                "name": "A Knight of the Seven Kingdoms (2026) S01 (1080p AMZN WEB-DL x265 10bit EAC3 Atmos 5.1 Silence)",
-                "btih": "17e079d3088670e739643cc565f41394dfdbc20e",
+                "id": 22,
+                "name": "A Knight of the Seven Kingdoms (2026) [tmdbid=224372]",
+                "btih": "03c4dbcb13bed24c1858e398058d3829050fbab1",
                 "resolution": "1080",
-                "encoding": "265",
-                "gigabytes": 8.01258924,
+                "encoding": "none",
+                "gigabytes": 1.167254446,
                 "creation": "1970-01-01T00:00:00.000000000Z",
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 162000,
-                "uuploaders": 30333
+                "udownloaders": 180799,
+                "uuploaders": 332
             },
             {
-                "id": 167,
-                "name": "a.knight.of.the.seven.kingdoms.s01.syncmer.web-dlrip.xvid.ac3.-hqh",
-                "btih": "5781452dcf32d8995f7f7f16e3093bc3f7295a5b",
-                "resolution": "sd",
-                "encoding": "xvid",
-                "gigabytes": 3.361131082,
+                "id": 119,
+                "name": "A Knight Of The Seven Kingdoms Season 1 Mp4 1080p",
+                "btih": "f94450e60acdcc3909b9beac8dfa814833b08dc3",
+                "resolution": "1080",
+                "encoding": "none",
+                "gigabytes": 5.805624544,
                 "creation": "1970-01-01T00:00:00.000000000Z",
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 161934,
-                "uuploaders": 7485
+                "udownloaders": 179465,
+                "uuploaders": 8977
+            },
+            {
+                "id": 21,
+                "name": "[XTORRENTY.ORG] A.Knight.of.the.Seven.Kingdoms.2026.S01.MULTi.1080p.HMAX.WEB-DL.H.264.DD5.1-RX",
+                "btih": "fe93548e70a064a77461ef0982bde75550aef584",
+                "resolution": "1080",
+                "encoding": "264",
+                "gigabytes": 13.725241742,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 175283,
+                "uuploaders": 2182
             },
             {
                 "id": 192,
@@ -55495,50 +55453,22 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 161156,
-                "uuploaders": 6444
+                "udownloaders": 172064,
+                "uuploaders": 6710
             },
             {
-                "id": 156,
-                "name": "A.Knight.Of.The.Seven.Kingdoms.S01.COMPLETE.2160p.MAX.WEB-DL.DV.HDR.MULTi.DDP5.1.Atmos.H265.MP4-BEN.THE.MEN",
-                "btih": "f28ea2f6e2442235270b9b93e21ceeb140227116",
-                "resolution": "2160",
-                "encoding": "265",
-                "gigabytes": 29.883664065,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 159864,
-                "uuploaders": 20640
-            },
-            {
-                "id": 157,
-                "name": "A.Knight.Of.The.Seven.Kingdoms.S01.COMPLETE.2160p.MAX.WEB-DL.DV.P5.DDP5.1.Atmos.H265.MP4-BEN.THE.MEN",
-                "btih": "10e242894fcc96c5b776aa44c9b951a05922f94f",
-                "resolution": "2160",
-                "encoding": "265",
-                "gigabytes": 24.194697087,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 159576,
-                "uuploaders": 13285
-            },
-            {
-                "id": 204,
-                "name": "A.Knight.Of.The.Seven.Kingdoms.S01e06.Final.WEBRIP.mp4",
-                "btih": "b99bf725fc48f743a4ee788375a6b3e43a131dff",
+                "id": 167,
+                "name": "a.knight.of.the.seven.kingdoms.s01.syncmer.web-dlrip.xvid.ac3.-hqh",
+                "btih": "5781452dcf32d8995f7f7f16e3093bc3f7295a5b",
                 "resolution": "sd",
-                "encoding": "none",
-                "gigabytes": 0.281119607,
+                "encoding": "xvid",
+                "gigabytes": 3.361131082,
                 "creation": "1970-01-01T00:00:00.000000000Z",
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 159234,
-                "uuploaders": 21026
+                "udownloaders": 170922,
+                "uuploaders": 7770
             },
             {
                 "id": 7,
@@ -55551,8 +55481,78 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 158600,
-                "uuploaders": 1422
+                "udownloaders": 170821,
+                "uuploaders": 1440
+            },
+            {
+                "id": 171,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA.mkv",
+                "btih": "33877043b0143b956b6c39ac801c2a25b84c240c",
+                "resolution": "1080",
+                "encoding": "265",
+                "gigabytes": 0.451031139,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 170229,
+                "uuploaders": 2699
+            },
+            {
+                "id": 157,
+                "name": "A.Knight.Of.The.Seven.Kingdoms.S01.COMPLETE.2160p.MAX.WEB-DL.DV.P5.DDP5.1.Atmos.H265.MP4-BEN.THE.MEN",
+                "btih": "10e242894fcc96c5b776aa44c9b951a05922f94f",
+                "resolution": "2160",
+                "encoding": "265",
+                "gigabytes": 24.194697087,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 170077,
+                "uuploaders": 16921
+            },
+            {
+                "id": 23,
+                "name": "A Knight of the Seven Kingdoms (2026) S01 (1080p AMZN WEB-DL x265 10bit EAC3 Atmos 5.1 Silence)",
+                "btih": "17e079d3088670e739643cc565f41394dfdbc20e",
+                "resolution": "1080",
+                "encoding": "265",
+                "gigabytes": 8.01258924,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 168744,
+                "uuploaders": 31599
+            },
+            {
+                "id": 156,
+                "name": "A.Knight.Of.The.Seven.Kingdoms.S01.COMPLETE.2160p.MAX.WEB-DL.DV.HDR.MULTi.DDP5.1.Atmos.H265.MP4-BEN.THE.MEN",
+                "btih": "f28ea2f6e2442235270b9b93e21ceeb140227116",
+                "resolution": "2160",
+                "encoding": "265",
+                "gigabytes": 29.883664065,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 168091,
+                "uuploaders": 22814
+            },
+            {
+                "id": 204,
+                "name": "A.Knight.Of.The.Seven.Kingdoms.S01e06.Final.WEBRIP.mp4",
+                "btih": "b99bf725fc48f743a4ee788375a6b3e43a131dff",
+                "resolution": "sd",
+                "encoding": "none",
+                "gigabytes": 0.281119607,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 165952,
+                "uuploaders": 21612
             },
             {
                 "id": 84,
@@ -55565,78 +55565,8 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 158569,
-                "uuploaders": 9629
-            },
-            {
-                "id": 250,
-                "name": "www.UIndex.org    -    A Knight of the Seven Kingdoms S01E06 2160p HMAX WEB-DL H 265 DDP5 1 Atmos-BiVerseADWeb",
-                "btih": "b298ca8a2f011f730361f594287b8e0a758f4994",
-                "resolution": "2160",
-                "encoding": "265",
-                "gigabytes": 1.850571901,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 158114,
-                "uuploaders": 6070
-            },
-            {
-                "id": 128,
-                "name": "A.Knight.of.the.Seven.Kingdoms.2026.S01.MULTi.DV.HDR.2160p.HMAX.WEB.Atmos.H265-TyHD",
-                "btih": "3475b5c32830863dd4139f58776bb61ff2019d80",
-                "resolution": "2160",
-                "encoding": "265",
-                "gigabytes": 18.205153299,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 157879,
-                "uuploaders": 16187
-            },
-            {
-                "id": 205,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.Il.domani.1080p.AMZN.WEB-DL.ITA.ENG.DDP5.1.H.264-G66.mkv",
-                "btih": "0d1cc1d1199c75e2ddf18c6c427e899598dddaa0",
-                "resolution": "1080",
-                "encoding": "264",
-                "gigabytes": 2.119003062,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 156814,
-                "uuploaders": 2122
-            },
-            {
-                "id": 246,
-                "name": "www.UIndex.org    -    A Knight of the Seven Kingdoms S01E06 1080p x265-ELiTE",
-                "btih": "1318e98ef9b6430e24001004f60f637243e1abd0",
-                "resolution": "1080",
-                "encoding": "265",
-                "gigabytes": 0.519402827,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 156741,
-                "uuploaders": 3532
-            },
-            {
-                "id": 43,
-                "name": "A Knight of the Seven Kingdoms [2026] S01 Dual YG",
-                "btih": "a63b444546a9207c01d71176ee11ac2505428159",
-                "resolution": "sd",
-                "encoding": "none",
-                "gigabytes": 11.35103142,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 155400,
-                "uuploaders": 17351
+                "udownloaders": 164119,
+                "uuploaders": 9795
             },
             {
                 "id": 249,
@@ -55649,106 +55579,78 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 155337,
-                "uuploaders": 5066
+                "udownloaders": 162737,
+                "uuploaders": 5366
             },
             {
-                "id": 162,
-                "name": "a.knight.of.the.seven.kingdoms.s01.kvk.web-dlrip.xvid.ac3.-hqh",
-                "btih": "693de1e32dccdfd142b65a8498f2d9cbd3916fdc",
-                "resolution": "sd",
-                "encoding": "xvid",
-                "gigabytes": 3.261546672,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 155151,
-                "uuploaders": 2038
-            },
-            {
-                "id": 124,
-                "name": "A.Knight.of.the.Seven.Kingdoms.(Season 01).Dragon Money Studio",
-                "btih": "ac738eee52b1a25b5b6d89197ea42bb58145487d",
-                "resolution": "sd",
-                "encoding": "none",
-                "gigabytes": 3.153754112,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 154464,
-                "uuploaders": 377
-            },
-            {
-                "id": 161,
-                "name": "A.Knight.Of.The.Seven.Kingdoms.S01.ITA.ENG.1080p.HMax.AAC.x265-Pir8",
-                "btih": "8df32c71c2676018fc1eca924ea869049edafd39",
+                "id": 246,
+                "name": "www.UIndex.org    -    A Knight of the Seven Kingdoms S01E06 1080p x265-ELiTE",
+                "btih": "1318e98ef9b6430e24001004f60f637243e1abd0",
                 "resolution": "1080",
                 "encoding": "265",
-                "gigabytes": 3.166842978,
+                "gigabytes": 0.519402827,
                 "creation": "1970-01-01T00:00:00.000000000Z",
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 153596,
-                "uuploaders": 4671
+                "udownloaders": 161867,
+                "uuploaders": 3675
             },
             {
-                "id": 145,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01.2160p.HMAX.WEB-DL.DV.HDR.H.265",
-                "btih": "a651924dd5fbd92ed23a21628c58fbb9b62ad768",
+                "id": 250,
+                "name": "www.UIndex.org    -    A Knight of the Seven Kingdoms S01E06 2160p HMAX WEB-DL H 265 DDP5 1 Atmos-BiVerseADWeb",
+                "btih": "b298ca8a2f011f730361f594287b8e0a758f4994",
                 "resolution": "2160",
                 "encoding": "265",
-                "gigabytes": 26.36432424,
+                "gigabytes": 1.850571901,
                 "creation": "1970-01-01T00:00:00.000000000Z",
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 151411,
-                "uuploaders": 5282
+                "udownloaders": 161253,
+                "uuploaders": 6297
             },
             {
-                "id": 173,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.1080p.ColdFilm.mkv",
-                "btih": "f86a2132cfc9c244b763ea22219845e5e7e834d8",
+                "id": 43,
+                "name": "A Knight of the Seven Kingdoms [2026] S01 Dual YG",
+                "btih": "a63b444546a9207c01d71176ee11ac2505428159",
+                "resolution": "sd",
+                "encoding": "none",
+                "gigabytes": 11.35103142,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 160624,
+                "uuploaders": 17991
+            },
+            {
+                "id": 205,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.Il.domani.1080p.AMZN.WEB-DL.ITA.ENG.DDP5.1.H.264-G66.mkv",
+                "btih": "0d1cc1d1199c75e2ddf18c6c427e899598dddaa0",
                 "resolution": "1080",
-                "encoding": "none",
-                "gigabytes": 1.399140914,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 151014,
-                "uuploaders": 887
-            },
-            {
-                "id": 278,
-                "name": "Рыцарь Семи Королевств",
-                "btih": "73b512b138927d865592ef5c9d4942fa8dd378c8",
-                "resolution": "2160",
-                "encoding": "none",
-                "gigabytes": 23.448186721,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 149402,
-                "uuploaders": 3386
-            },
-            {
-                "id": 154,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01.720p.x264-FENiX",
-                "btih": "c37aab5c8830be1b5e454af6a9ece331e681d417",
-                "resolution": "720",
                 "encoding": "264",
-                "gigabytes": 2.65113141,
+                "gigabytes": 2.119003062,
                 "creation": "1970-01-01T00:00:00.000000000Z",
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 147825,
-                "uuploaders": 18492
+                "udownloaders": 160472,
+                "uuploaders": 2148
+            },
+            {
+                "id": 128,
+                "name": "A.Knight.of.the.Seven.Kingdoms.2026.S01.MULTi.DV.HDR.2160p.HMAX.WEB.Atmos.H265-TyHD",
+                "btih": "3475b5c32830863dd4139f58776bb61ff2019d80",
+                "resolution": "2160",
+                "encoding": "265",
+                "gigabytes": 18.205153299,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 160461,
+                "uuploaders": 16520
             },
             {
                 "id": 244,
@@ -55761,106 +55663,78 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 146261,
-                "uuploaders": 231
+                "udownloaders": 160065,
+                "uuploaders": 257
             },
             {
-                "id": 188,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.400p.ColdFilm.avi",
-                "btih": "4caf3d0fc25003de396c382bfb4a4af0a297334e",
+                "id": 162,
+                "name": "a.knight.of.the.seven.kingdoms.s01.kvk.web-dlrip.xvid.ac3.-hqh",
+                "btih": "693de1e32dccdfd142b65a8498f2d9cbd3916fdc",
                 "resolution": "sd",
-                "encoding": "none",
-                "gigabytes": 0.377446766,
+                "encoding": "xvid",
+                "gigabytes": 3.261546672,
                 "creation": "1970-01-01T00:00:00.000000000Z",
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 146223,
-                "uuploaders": 464
+                "udownloaders": 158741,
+                "uuploaders": 2130
             },
             {
-                "id": 136,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01.1080p.WEB-DL.NewComers",
-                "btih": "7052fb31386456a87242c32ed2813ed1bb5189d2",
+                "id": 173,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.1080p.ColdFilm.mkv",
+                "btih": "f86a2132cfc9c244b763ea22219845e5e7e834d8",
                 "resolution": "1080",
                 "encoding": "none",
-                "gigabytes": 13.019198342,
+                "gigabytes": 1.399140914,
                 "creation": "1970-01-01T00:00:00.000000000Z",
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 144975,
-                "uuploaders": 800
+                "udownloaders": 158267,
+                "uuploaders": 911
             },
             {
-                "id": 262,
-                "name": "www.UIndex.org    -    A.Knight.of.the.Seven.Kingdoms.S01E06.1080p.HEVC.x265-MeGusta",
-                "btih": "a18dab3705d8c4e13efbfaae45879bdfdb6f0898",
+                "id": 161,
+                "name": "A.Knight.Of.The.Seven.Kingdoms.S01.ITA.ENG.1080p.HMax.AAC.x265-Pir8",
+                "btih": "8df32c71c2676018fc1eca924ea869049edafd39",
                 "resolution": "1080",
                 "encoding": "265",
-                "gigabytes": 0.368327016,
+                "gigabytes": 3.166842978,
                 "creation": "1970-01-01T00:00:00.000000000Z",
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 144909,
-                "uuploaders": 3967
+                "udownloaders": 158256,
+                "uuploaders": 4852
             },
             {
-                "id": 280,
-                "name": "【高清剧集网发布 www.BTHDTV.com】七王国的骑士.第一季[杜比视界版本][第06集][简繁英字幕].2160p.HBOMax.WEB-DL.DDP.5.1.Atmos.DV.H.265-BlackTV",
-                "btih": "e3de0552a0d431e72a6e17174672701d8af3990b",
+                "id": 145,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01.2160p.HMAX.WEB-DL.DV.HDR.H.265",
+                "btih": "a651924dd5fbd92ed23a21628c58fbb9b62ad768",
                 "resolution": "2160",
                 "encoding": "265",
-                "gigabytes": 2.437130146,
+                "gigabytes": 26.36432424,
                 "creation": "1970-01-01T00:00:00.000000000Z",
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 144764,
-                "uuploaders": 2057
+                "udownloaders": 158107,
+                "uuploaders": 5338
             },
             {
-                "id": 151,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01.720p.MAX.WEB-DL.DDP5.1.H.264-",
-                "btih": "cf730e5f518b75461f3b844170e4fdc63fa0fe34",
-                "resolution": "720",
-                "encoding": "264",
-                "gigabytes": 10.672740176,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 144090,
-                "uuploaders": 2129
-            },
-            {
-                "id": 25,
-                "name": "A Knight Of The Seven Kingdoms (2026) Season 1 S01 (1080p AMZN WEB-DL x265 HEVC 10bit DDP 5.1 Vyndros)",
-                "btih": "a90f3e77a20f70a88fd9d08498731459e196130b",
-                "resolution": "1080",
-                "encoding": "265",
-                "gigabytes": 5.874923939,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 144039,
-                "uuploaders": 10825
-            },
-            {
-                "id": 133,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01.1080p.Dub.Ru.Ultradox",
-                "btih": "782e1748330e79b2edb3c1072fa6bd081684ab89",
-                "resolution": "1080",
+                "id": 124,
+                "name": "A.Knight.of.the.Seven.Kingdoms.(Season 01).Dragon Money Studio",
+                "btih": "ac738eee52b1a25b5b6d89197ea42bb58145487d",
+                "resolution": "sd",
                 "encoding": "none",
-                "gigabytes": 8.229359389,
+                "gigabytes": 3.153754112,
                 "creation": "1970-01-01T00:00:00.000000000Z",
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 142916,
-                "uuploaders": 369
+                "udownloaders": 156895,
+                "uuploaders": 389
             },
             {
                 "id": 26,
@@ -55873,120 +55747,64 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 142701,
-                "uuploaders": 705
+                "udownloaders": 156344,
+                "uuploaders": 719
             },
             {
-                "id": 253,
-                "name": "www.UIndex.org    -    A Knight of the Seven Kingdoms S01E06 The Morrow 1080p AMZN WEB-DL DDP5 1 Atmos H 264-FLUX",
-                "btih": "658e9ffad84b9e70abfce993875f4845afdf611e",
-                "resolution": "1080",
+                "id": 151,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01.720p.MAX.WEB-DL.DDP5.1.H.264-",
+                "btih": "cf730e5f518b75461f3b844170e4fdc63fa0fe34",
+                "resolution": "720",
                 "encoding": "264",
-                "gigabytes": 2.002354875,
+                "gigabytes": 10.672740176,
                 "creation": "1970-01-01T00:00:00.000000000Z",
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 142182,
-                "uuploaders": 2818
+                "udownloaders": 155338,
+                "uuploaders": 2181
             },
             {
-                "id": 219,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.The.Morrow.2160p.HMAX.WEB-DL.ITA.ENG.DDP5.1.Atmos.DV.HDR.H.265-G66.mkv",
-                "btih": "5b535d7135a6547ea38424d9b8e9d256157cc35a",
+                "id": 278,
+                "name": "Рыцарь Семи Королевств",
+                "btih": "73b512b138927d865592ef5c9d4942fa8dd378c8",
                 "resolution": "2160",
-                "encoding": "265",
-                "gigabytes": 2.571872144,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 141752,
-                "uuploaders": 9415
-            },
-            {
-                "id": 239,
-                "name": "www.1TamilBlasters.codes - A Knight of the Seven Kingdoms (2026) S01 EP(06) [1080p HD AVC - x264 - [Tam + Tel + Hin + Eng] - AAC - 800MB - ESub].mkv",
-                "btih": "8f622fa68de762ba8dfe0c82914b7bdb7b9ee52a",
-                "resolution": "1080",
-                "encoding": "264",
-                "gigabytes": 0.839612416,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 141267,
-                "uuploaders": 852
-            },
-            {
-                "id": 80,
-                "name": "A Knight Of The Seven Kingdoms S01e01-06 (1080p Ita Eng Spa h265 10bit SubS) byMe7alh",
-                "btih": "51d1eecffc58aace4fe2ea28378ac5eb6b6b00cc",
-                "resolution": "1080",
-                "encoding": "265",
-                "gigabytes": 3.524896316,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 141201,
-                "uuploaders": 6626
-            },
-            {
-                "id": 254,
-                "name": "www.UIndex.org    -    A Knight of the Seven Kingdoms S01E06 The Morrow 1080p AMZN WEB-DL DDP5 1 H 264-NTb",
-                "btih": "fec20d52c7e4bf71a2e1cf041d5ad8c949e08892",
-                "resolution": "1080",
-                "encoding": "264",
-                "gigabytes": 1.972950664,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 140594,
-                "uuploaders": 4608
-            },
-            {
-                "id": 221,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.The.Morrow.720p.AMZN.WEB-DL.DDP5.1.H.264-playWEB",
-                "btih": "c975fa4910d74624b1e08e7c2cf65d2b3294766f",
-                "resolution": "720",
-                "encoding": "264",
-                "gigabytes": 0.827258619,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 140555,
-                "uuploaders": 462
-            },
-            {
-                "id": 213,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.rus.LostFilm.TV.avi",
-                "btih": "1f328c8b79d9bee06ec019c8fb475e8caf038b5f",
-                "resolution": "720",
                 "encoding": "none",
-                "gigabytes": 0.478527488,
+                "gigabytes": 23.448186721,
                 "creation": "1970-01-01T00:00:00.000000000Z",
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 138862,
-                "uuploaders": 5497
+                "udownloaders": 153830,
+                "uuploaders": 3392
             },
             {
-                "id": 150,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01.720p.Dub.Ru.Ultradox",
-                "btih": "fd22ec10cfeac64accbfc6b1d02c58a89a39b0fc",
+                "id": 154,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01.720p.x264-FENiX",
+                "btih": "c37aab5c8830be1b5e454af6a9ece331e681d417",
                 "resolution": "720",
-                "encoding": "none",
-                "gigabytes": 5.089875524,
+                "encoding": "264",
+                "gigabytes": 2.65113141,
                 "creation": "1970-01-01T00:00:00.000000000Z",
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 138086,
-                "uuploaders": 1179
+                "udownloaders": 153634,
+                "uuploaders": 19226
+            },
+            {
+                "id": 136,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01.1080p.WEB-DL.NewComers",
+                "btih": "7052fb31386456a87242c32ed2813ed1bb5189d2",
+                "resolution": "1080",
+                "encoding": "none",
+                "gigabytes": 13.019198342,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 153086,
+                "uuploaders": 823
             },
             {
                 "id": 6,
@@ -55999,120 +55817,22 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 137687,
-                "uuploaders": 1172
+                "udownloaders": 150032,
+                "uuploaders": 1189
             },
             {
-                "id": 73,
-                "name": "A Knight of the Seven Kingdoms S01 [DUB] [Dragon Money Studio] 1080p",
-                "btih": "9d29a253e51d6eb381e5d861855a2b446d82c30f",
-                "resolution": "1080",
+                "id": 188,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.400p.ColdFilm.avi",
+                "btih": "4caf3d0fc25003de396c382bfb4a4af0a297334e",
+                "resolution": "sd",
                 "encoding": "none",
-                "gigabytes": 12.890692491,
+                "gigabytes": 0.377446766,
                 "creation": "1970-01-01T00:00:00.000000000Z",
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 137340,
-                "uuploaders": 13465
-            },
-            {
-                "id": 163,
-                "name": "a.knight.of.the.seven.kingdoms.s01.lep.web-dlrip.xvid.ac3.-hqh",
-                "btih": "8e75418c4e7fb47ef15d31a4eedabd2618567bd8",
-                "resolution": "sd",
-                "encoding": "xvid",
-                "gigabytes": 2.962543732,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 136611,
-                "uuploaders": 507
-            },
-            {
-                "id": 92,
-                "name": "A Knight of the Seven Kingdoms S01E06 4K DV-HDR WebDL H265 AC3 5.1.mkv",
-                "btih": "8adcaffa38154e1c65f425680315acd6cd86d3f8",
-                "resolution": "sd",
-                "encoding": "265",
-                "gigabytes": 2.436645779,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 136369,
-                "uuploaders": 3875
-            },
-            {
-                "id": 217,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.The.Morrow.1080p.HMAX.WEB-DL.ENG.Atmos.ITA.DDP5.1.H264-TheBlackKing.mkv",
-                "btih": "5568716bdadbfc5b469f8228071aeec0984f6bee",
-                "resolution": "1080",
-                "encoding": "264",
-                "gigabytes": 2.061294054,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 135978,
-                "uuploaders": 3759
-            },
-            {
-                "id": 242,
-                "name": "www.1TamilMV.earth - A Knight of the Seven Kingdoms S01E06 The Morrow 720p WEB-DL x264 (AAC 2.0 - 64kbps) [Tam + Tel + Hin + Eng] ESub.mkv",
-                "btih": "282babf9535ad2e7ebec7533576cad0c7b6f3a9a",
-                "resolution": "720",
-                "encoding": "264",
-                "gigabytes": 0.330075584,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 135106,
-                "uuploaders": 1532
-            },
-            {
-                "id": 240,
-                "name": "www.1TamilBlasters.codes - A Knight of the Seven Kingdoms (2026) S01 EP(06) [720p HD AVC - x264 - [Tam + Tel + Hin + Eng] - AAC - 400MB - ESub].mkv",
-                "btih": "3f6ce0e767a2758214b62ee926a4152101c6b95e",
-                "resolution": "720",
-                "encoding": "264",
-                "gigabytes": 0.405407513,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 134641,
-                "uuploaders": 694
-            },
-            {
-                "id": 285,
-                "name": "【高清剧集网发布 www.DDHDTV.com】七王国的骑士.第一季[杜比视界版本][全6集][简繁英字幕].2160p.HBOMax.WEB-DL.DDP.5.1.Atmos.DV.H.265-BlackTV",
-                "btih": "93e5246f3c723de77ae954f262ee18028aba5a3d",
-                "resolution": "2160",
-                "encoding": "265",
-                "gigabytes": 22.696022869,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 134071,
-                "uuploaders": 11907
-            },
-            {
-                "id": 85,
-                "name": "A Knight of the Seven Kingdoms S01E06 1080p SDR WebDL H265 AC3 5.1.mkv",
-                "btih": "0074ea05bd772bdea7efe59486d33bc48741a7c0",
-                "resolution": "1080",
-                "encoding": "265",
-                "gigabytes": 0.840954307,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 133470,
-                "uuploaders": 1773
+                "udownloaders": 149970,
+                "uuploaders": 474
             },
             {
                 "id": 265,
@@ -56125,22 +55845,288 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 133236,
-                "uuploaders": 3301
+                "udownloaders": 149676,
+                "uuploaders": 3333
             },
             {
-                "id": 209,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.MULTi.2160p.HMAX.WEB-DL.DV.HDR.H265.DDP5.1.Atmos-K83.mkv",
-                "btih": "3b4a7f3e41edf851c77ce9c5720284dea36ff049",
-                "resolution": "2160",
+                "id": 262,
+                "name": "www.UIndex.org    -    A.Knight.of.the.Seven.Kingdoms.S01E06.1080p.HEVC.x265-MeGusta",
+                "btih": "a18dab3705d8c4e13efbfaae45879bdfdb6f0898",
+                "resolution": "1080",
                 "encoding": "265",
-                "gigabytes": 2.483514333,
+                "gigabytes": 0.368327016,
                 "creation": "1970-01-01T00:00:00.000000000Z",
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 132259,
-                "uuploaders": 868
+                "udownloaders": 149023,
+                "uuploaders": 4119
+            },
+            {
+                "id": 25,
+                "name": "A Knight Of The Seven Kingdoms (2026) Season 1 S01 (1080p AMZN WEB-DL x265 HEVC 10bit DDP 5.1 Vyndros)",
+                "btih": "a90f3e77a20f70a88fd9d08498731459e196130b",
+                "resolution": "1080",
+                "encoding": "265",
+                "gigabytes": 5.874923939,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 148965,
+                "uuploaders": 11193
+            },
+            {
+                "id": 280,
+                "name": "【高清剧集网发布 www.BTHDTV.com】七王国的骑士.第一季[杜比视界版本][第06集][简繁英字幕].2160p.HBOMax.WEB-DL.DDP.5.1.Atmos.DV.H.265-BlackTV",
+                "btih": "e3de0552a0d431e72a6e17174672701d8af3990b",
+                "resolution": "2160",
+                "encoding": "265",
+                "gigabytes": 2.437130146,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 148466,
+                "uuploaders": 2155
+            },
+            {
+                "id": 221,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.The.Morrow.720p.AMZN.WEB-DL.DDP5.1.H.264-playWEB",
+                "btih": "c975fa4910d74624b1e08e7c2cf65d2b3294766f",
+                "resolution": "720",
+                "encoding": "264",
+                "gigabytes": 0.827258619,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 148462,
+                "uuploaders": 475
+            },
+            {
+                "id": 133,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01.1080p.Dub.Ru.Ultradox",
+                "btih": "782e1748330e79b2edb3c1072fa6bd081684ab89",
+                "resolution": "1080",
+                "encoding": "none",
+                "gigabytes": 8.229359389,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 147910,
+                "uuploaders": 406
+            },
+            {
+                "id": 240,
+                "name": "www.1TamilBlasters.codes - A Knight of the Seven Kingdoms (2026) S01 EP(06) [720p HD AVC - x264 - [Tam + Tel + Hin + Eng] - AAC - 400MB - ESub].mkv",
+                "btih": "3f6ce0e767a2758214b62ee926a4152101c6b95e",
+                "resolution": "720",
+                "encoding": "264",
+                "gigabytes": 0.405407513,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 147727,
+                "uuploaders": 718
+            },
+            {
+                "id": 219,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.The.Morrow.2160p.HMAX.WEB-DL.ITA.ENG.DDP5.1.Atmos.DV.HDR.H.265-G66.mkv",
+                "btih": "5b535d7135a6547ea38424d9b8e9d256157cc35a",
+                "resolution": "2160",
+                "encoding": "265",
+                "gigabytes": 2.571872144,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 147568,
+                "uuploaders": 9620
+            },
+            {
+                "id": 80,
+                "name": "A Knight Of The Seven Kingdoms S01e01-06 (1080p Ita Eng Spa h265 10bit SubS) byMe7alh",
+                "btih": "51d1eecffc58aace4fe2ea28378ac5eb6b6b00cc",
+                "resolution": "1080",
+                "encoding": "265",
+                "gigabytes": 3.524896316,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 147200,
+                "uuploaders": 6891
+            },
+            {
+                "id": 253,
+                "name": "www.UIndex.org    -    A Knight of the Seven Kingdoms S01E06 The Morrow 1080p AMZN WEB-DL DDP5 1 Atmos H 264-FLUX",
+                "btih": "658e9ffad84b9e70abfce993875f4845afdf611e",
+                "resolution": "1080",
+                "encoding": "264",
+                "gigabytes": 2.002354875,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 147129,
+                "uuploaders": 2856
+            },
+            {
+                "id": 150,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01.720p.Dub.Ru.Ultradox",
+                "btih": "fd22ec10cfeac64accbfc6b1d02c58a89a39b0fc",
+                "resolution": "720",
+                "encoding": "none",
+                "gigabytes": 5.089875524,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 146443,
+                "uuploaders": 1196
+            },
+            {
+                "id": 254,
+                "name": "www.UIndex.org    -    A Knight of the Seven Kingdoms S01E06 The Morrow 1080p AMZN WEB-DL DDP5 1 H 264-NTb",
+                "btih": "fec20d52c7e4bf71a2e1cf041d5ad8c949e08892",
+                "resolution": "1080",
+                "encoding": "264",
+                "gigabytes": 1.972950664,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 145346,
+                "uuploaders": 4952
+            },
+            {
+                "id": 239,
+                "name": "www.1TamilBlasters.codes - A Knight of the Seven Kingdoms (2026) S01 EP(06) [1080p HD AVC - x264 - [Tam + Tel + Hin + Eng] - AAC - 800MB - ESub].mkv",
+                "btih": "8f622fa68de762ba8dfe0c82914b7bdb7b9ee52a",
+                "resolution": "1080",
+                "encoding": "264",
+                "gigabytes": 0.839612416,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 144461,
+                "uuploaders": 885
+            },
+            {
+                "id": 285,
+                "name": "【高清剧集网发布 www.DDHDTV.com】七王国的骑士.第一季[杜比视界版本][全6集][简繁英字幕].2160p.HBOMax.WEB-DL.DDP.5.1.Atmos.DV.H.265-BlackTV",
+                "btih": "93e5246f3c723de77ae954f262ee18028aba5a3d",
+                "resolution": "2160",
+                "encoding": "265",
+                "gigabytes": 22.696022869,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 144295,
+                "uuploaders": 12084
+            },
+            {
+                "id": 92,
+                "name": "A Knight of the Seven Kingdoms S01E06 4K DV-HDR WebDL H265 AC3 5.1.mkv",
+                "btih": "8adcaffa38154e1c65f425680315acd6cd86d3f8",
+                "resolution": "sd",
+                "encoding": "265",
+                "gigabytes": 2.436645779,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 143879,
+                "uuploaders": 4087
+            },
+            {
+                "id": 85,
+                "name": "A Knight of the Seven Kingdoms S01E06 1080p SDR WebDL H265 AC3 5.1.mkv",
+                "btih": "0074ea05bd772bdea7efe59486d33bc48741a7c0",
+                "resolution": "1080",
+                "encoding": "265",
+                "gigabytes": 0.840954307,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 142621,
+                "uuploaders": 1810
+            },
+            {
+                "id": 213,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.rus.LostFilm.TV.avi",
+                "btih": "1f328c8b79d9bee06ec019c8fb475e8caf038b5f",
+                "resolution": "720",
+                "encoding": "none",
+                "gigabytes": 0.478527488,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 142121,
+                "uuploaders": 5590
+            },
+            {
+                "id": 217,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.The.Morrow.1080p.HMAX.WEB-DL.ENG.Atmos.ITA.DDP5.1.H264-TheBlackKing.mkv",
+                "btih": "5568716bdadbfc5b469f8228071aeec0984f6bee",
+                "resolution": "1080",
+                "encoding": "264",
+                "gigabytes": 2.061294054,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 142102,
+                "uuploaders": 3945
+            },
+            {
+                "id": 73,
+                "name": "A Knight of the Seven Kingdoms S01 [DUB] [Dragon Money Studio] 1080p",
+                "btih": "9d29a253e51d6eb381e5d861855a2b446d82c30f",
+                "resolution": "1080",
+                "encoding": "none",
+                "gigabytes": 12.890692491,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 141941,
+                "uuploaders": 13684
+            },
+            {
+                "id": 242,
+                "name": "www.1TamilMV.earth - A Knight of the Seven Kingdoms S01E06 The Morrow 720p WEB-DL x264 (AAC 2.0 - 64kbps) [Tam + Tel + Hin + Eng] ESub.mkv",
+                "btih": "282babf9535ad2e7ebec7533576cad0c7b6f3a9a",
+                "resolution": "720",
+                "encoding": "264",
+                "gigabytes": 0.330075584,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 141220,
+                "uuploaders": 1585
+            },
+            {
+                "id": 163,
+                "name": "a.knight.of.the.seven.kingdoms.s01.lep.web-dlrip.xvid.ac3.-hqh",
+                "btih": "8e75418c4e7fb47ef15d31a4eedabd2618567bd8",
+                "resolution": "sd",
+                "encoding": "xvid",
+                "gigabytes": 2.962543732,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 138563,
+                "uuploaders": 517
             },
             {
                 "id": 247,
@@ -56153,22 +56139,8 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 132157,
-                "uuploaders": 3476
-            },
-            {
-                "id": 255,
-                "name": "www.UIndex.org    -    A Knight of the Seven Kingdoms S01E06 The Morrow 1080p AMZN WEB-DL DDP5 1 H 264-playWEB",
-                "btih": "6ea57aad6f1051ea6f8c6a6a97526b68f453b1b5",
-                "resolution": "1080",
-                "encoding": "264",
-                "gigabytes": 1.972932594,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 130048,
-                "uuploaders": 9470
+                "udownloaders": 136789,
+                "uuploaders": 3819
             },
             {
                 "id": 286,
@@ -56181,8 +56153,36 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 129237,
-                "uuploaders": 10191
+                "udownloaders": 136108,
+                "uuploaders": 10430
+            },
+            {
+                "id": 255,
+                "name": "www.UIndex.org    -    A Knight of the Seven Kingdoms S01E06 The Morrow 1080p AMZN WEB-DL DDP5 1 H 264-playWEB",
+                "btih": "6ea57aad6f1051ea6f8c6a6a97526b68f453b1b5",
+                "resolution": "1080",
+                "encoding": "264",
+                "gigabytes": 1.972932594,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 136002,
+                "uuploaders": 9509
+            },
+            {
+                "id": 209,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.MULTi.2160p.HMAX.WEB-DL.DV.HDR.H265.DDP5.1.Atmos-K83.mkv",
+                "btih": "3b4a7f3e41edf851c77ce9c5720284dea36ff049",
+                "resolution": "2160",
+                "encoding": "265",
+                "gigabytes": 2.483514333,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 135900,
+                "uuploaders": 889
             },
             {
                 "id": 248,
@@ -56195,36 +56195,8 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 129222,
-                "uuploaders": 7024
-            },
-            {
-                "id": 243,
-                "name": "www.FiberMovies.com - A.Knight.of.the.Seven.Kingdoms.2026.S01.1080p.Hindi.Dual.WEB.HDRip.DDP.5.1.x264.ESubs",
-                "btih": "963a4ed43d0f263bbfd57e9d574f2b769041fc25",
-                "resolution": "1080",
-                "encoding": "264",
-                "gigabytes": 4.038219374,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 128305,
-                "uuploaders": 2461
-            },
-            {
-                "id": 159,
-                "name": "A.Knight.of.the.Seven.Kingdoms.s01.HD720p.WEBRip.Rus.RuDub.tv",
-                "btih": "e1914697e77adc114acd66127e2a0d7d307bc0ad",
-                "resolution": "720",
-                "encoding": "none",
-                "gigabytes": 6.677478319,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 127479,
-                "uuploaders": 575
+                "udownloaders": 135040,
+                "uuploaders": 7068
             },
             {
                 "id": 279,
@@ -56237,64 +56209,8 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 126779,
-                "uuploaders": 817
-            },
-            {
-                "id": 41,
-                "name": "A Knight of the Seven Kingdoms 2026 S01 Complete Hindi Dual Audio www.ExtraFlix.pw 720p Web-DL ESubs",
-                "btih": "39f2dea646c76d53f8b7fe0463829fa5bf1a629a",
-                "resolution": "720",
-                "encoding": "none",
-                "gigabytes": 2.406078979,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 126503,
-                "uuploaders": 741
-            },
-            {
-                "id": 158,
-                "name": "A.Knight.of.the.Seven.Kingdoms.s01.HD1080p.WEBRip.Rus.RuDub.tv",
-                "btih": "53430f7c4c6bd939f58927e2b7bd253801e30889",
-                "resolution": "1080",
-                "encoding": "none",
-                "gigabytes": 12.287346214,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 125897,
-                "uuploaders": 639
-            },
-            {
-                "id": 31,
-                "name": "A Knight of the Seven Kingdoms 2026 [S01] [10Bit SDR] [2160p.WEB-DL.H265.EAC3-AS76-FT] [ENG-Lektor PL] [Alusia]",
-                "btih": "1b60f9cc302e6f5ce140ebac783a6f79d68e01b8",
-                "resolution": "2160",
-                "encoding": "265",
-                "gigabytes": 13.645146618,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 125706,
-                "uuploaders": 2035
-            },
-            {
-                "id": 44,
-                "name": "A Knight of the Seven Kingdoms [Miniserial] [10Bit] [1080p.WEB-DL.H264.EAC3-AS76-FT] [ENG-Lektor PL] [Alusia]",
-                "btih": "221417fd5f03e9c0d5b1a5df477c75a8fb52118e",
-                "resolution": "1080",
-                "encoding": "264",
-                "gigabytes": 5.381079122,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 124505,
-                "uuploaders": 1464
+                "udownloaders": 133133,
+                "uuploaders": 895
             },
             {
                 "id": 160,
@@ -56307,22 +56223,78 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 123952,
-                "uuploaders": 229
+                "udownloaders": 132077,
+                "uuploaders": 235
             },
             {
-                "id": 81,
-                "name": "A Knight Of The Seven Kingdoms S01e01-06 (720p Ita Eng Spa SubS) byMe7alh",
-                "btih": "1c32137af0dfffa4b64cf63ea5d9696efb3c2e92",
-                "resolution": "720",
-                "encoding": "none",
-                "gigabytes": 6.358800128,
+                "id": 243,
+                "name": "www.FiberMovies.com - A.Knight.of.the.Seven.Kingdoms.2026.S01.1080p.Hindi.Dual.WEB.HDRip.DDP.5.1.x264.ESubs",
+                "btih": "963a4ed43d0f263bbfd57e9d574f2b769041fc25",
+                "resolution": "1080",
+                "encoding": "264",
+                "gigabytes": 4.038219374,
                 "creation": "1970-01-01T00:00:00.000000000Z",
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 123421,
-                "uuploaders": 5065
+                "udownloaders": 131933,
+                "uuploaders": 2470
+            },
+            {
+                "id": 158,
+                "name": "A.Knight.of.the.Seven.Kingdoms.s01.HD1080p.WEBRip.Rus.RuDub.tv",
+                "btih": "53430f7c4c6bd939f58927e2b7bd253801e30889",
+                "resolution": "1080",
+                "encoding": "none",
+                "gigabytes": 12.287346214,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 131790,
+                "uuploaders": 653
+            },
+            {
+                "id": 159,
+                "name": "A.Knight.of.the.Seven.Kingdoms.s01.HD720p.WEBRip.Rus.RuDub.tv",
+                "btih": "e1914697e77adc114acd66127e2a0d7d307bc0ad",
+                "resolution": "720",
+                "encoding": "none",
+                "gigabytes": 6.677478319,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 131290,
+                "uuploaders": 588
+            },
+            {
+                "id": 41,
+                "name": "A Knight of the Seven Kingdoms 2026 S01 Complete Hindi Dual Audio www.ExtraFlix.pw 720p Web-DL ESubs",
+                "btih": "39f2dea646c76d53f8b7fe0463829fa5bf1a629a",
+                "resolution": "720",
+                "encoding": "none",
+                "gigabytes": 2.406078979,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 130963,
+                "uuploaders": 821
+            },
+            {
+                "id": 31,
+                "name": "A Knight of the Seven Kingdoms 2026 [S01] [10Bit SDR] [2160p.WEB-DL.H265.EAC3-AS76-FT] [ENG-Lektor PL] [Alusia]",
+                "btih": "1b60f9cc302e6f5ce140ebac783a6f79d68e01b8",
+                "resolution": "2160",
+                "encoding": "265",
+                "gigabytes": 13.645146618,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 129654,
+                "uuploaders": 2092
             },
             {
                 "id": 182,
@@ -56335,8 +56307,8 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 123005,
-                "uuploaders": 876
+                "udownloaders": 129513,
+                "uuploaders": 895
             },
             {
                 "id": 170,
@@ -56349,36 +56321,22 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 122693,
-                "uuploaders": 3038
+                "udownloaders": 128527,
+                "uuploaders": 3205
             },
             {
-                "id": 27,
-                "name": "A Knight of the Seven Kingdoms (S01) (2026) WEBRip 1080p H.265 [UKR_ENG] [Hurtom]",
-                "btih": "0667124799ce0ac8d6d97261c0068d2eab8da30b",
+                "id": 44,
+                "name": "A Knight of the Seven Kingdoms [Miniserial] [10Bit] [1080p.WEB-DL.H264.EAC3-AS76-FT] [ENG-Lektor PL] [Alusia]",
+                "btih": "221417fd5f03e9c0d5b1a5df477c75a8fb52118e",
                 "resolution": "1080",
-                "encoding": "265",
-                "gigabytes": 5.600848506,
+                "encoding": "264",
+                "gigabytes": 5.381079122,
                 "creation": "1970-01-01T00:00:00.000000000Z",
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 122346,
-                "uuploaders": 809
-            },
-            {
-                "id": 206,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.Il.domani.1080p.AMZN.WEB-DL.ITA.ENG.DDP5.1.H.265-G66.mkv",
-                "btih": "d0d390492114a230e95f087f38b1396a0559e202",
-                "resolution": "1080",
-                "encoding": "265",
-                "gigabytes": 1.426321794,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 121954,
-                "uuploaders": 2340
+                "udownloaders": 128359,
+                "uuploaders": 1512
             },
             {
                 "id": 148,
@@ -56391,120 +56349,22 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 120341,
-                "uuploaders": 359
+                "udownloaders": 128088,
+                "uuploaders": 371
             },
             {
-                "id": 215,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.The.Morrow.1080p.AMZN.WEB-DL.DDP5.1.H.264-playWEB",
-                "btih": "e5ed1cce38ff9f85849cf1afcd21ca1815ee8f96",
+                "id": 27,
+                "name": "A Knight of the Seven Kingdoms (S01) (2026) WEBRip 1080p H.265 [UKR_ENG] [Hurtom]",
+                "btih": "0667124799ce0ac8d6d97261c0068d2eab8da30b",
                 "resolution": "1080",
-                "encoding": "264",
-                "gigabytes": 1.972957517,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 118973,
-                "uuploaders": 302
-            },
-            {
-                "id": 9,
-                "name": "[DEVIL-TORRENTS.PL] A.Knight.of.the.Seven.Kingdoms.Sezon01.MULTi.080p.AMZN.WEB-DL.H264.DDP5.1.Atmos-K83",
-                "btih": "4b981cf61a92e9585a0acf9ddf574eb5e52335e8",
-                "resolution": "1080",
-                "encoding": "264",
-                "gigabytes": 13.690603605,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 116853,
-                "uuploaders": 1227
-            },
-            {
-                "id": 194,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.720p.ColdFilm.mkv",
-                "btih": "0b9c4ec8b8d97c44e9679b25edb4bbe921e76c27",
-                "resolution": "720",
-                "encoding": "none",
-                "gigabytes": 0.849855083,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 116109,
-                "uuploaders": 419
-            },
-            {
-                "id": 24,
-                "name": "A Knight of the Seven Kingdoms (2026) Season 1  (S01E01-E06) (2160p HMAX WEB-DL DV HDR x265 10bit HEVC) (Audio Polish - English - MULTiSub) (elladajarek)",
-                "btih": "6bc6d5b098689ee661707a52502c3c4eb7fa854f",
-                "resolution": "2160",
                 "encoding": "265",
-                "gigabytes": 22.68565843,
+                "gigabytes": 5.600848506,
                 "creation": "1970-01-01T00:00:00.000000000Z",
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 115612,
-                "uuploaders": 924
-            },
-            {
-                "id": 138,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01.1080p.WEBRip.DS4K.AV1.DDP5.1-dAV1nci",
-                "btih": "0688ae3cf71c59cff4165468bf45713fa6ed5966",
-                "resolution": "1080",
-                "encoding": "none",
-                "gigabytes": 3.019808327,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 114667,
-                "uuploaders": 4585
-            },
-            {
-                "id": 233,
-                "name": "A.Knight.of.the.Seven.Kingdoms.WEB-DL.2160p.x265.[Hurtom]",
-                "btih": "b59fcb5657390bb5a2445f6207e17e98391536e8",
-                "resolution": "2160",
-                "encoding": "265",
-                "gigabytes": 23.450367381,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 114591,
-                "uuploaders": 1747
-            },
-            {
-                "id": 199,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.720p.Subtitulado.Esp.SC.mp4",
-                "btih": "98224d57a6ba00a17b774f03e8de90df6a87b3fd",
-                "resolution": "720",
-                "encoding": "none",
-                "gigabytes": 0.333735653,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 114279,
-                "uuploaders": 735
-            },
-            {
-                "id": 241,
-                "name": "www.1TamilMV.earth - A Knight of the Seven Kingdoms S01E06 The Morrow 480p WEB-DL x264 (AAC 2.0 - 64kbps) [Tam + Tel + Hin] ESub.mkv",
-                "btih": "73b8531252c7aac469acfde9678efba29d46b957",
-                "resolution": "sd",
-                "encoding": "264",
-                "gigabytes": 0.132845055,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 113447,
-                "uuploaders": 650
+                "udownloaders": 127471,
+                "uuploaders": 861
             },
             {
                 "id": 276,
@@ -56517,36 +56377,148 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 112958,
-                "uuploaders": 1603
+                "udownloaders": 126991,
+                "uuploaders": 1665
             },
             {
-                "id": 260,
-                "name": "www.UIndex.org    -    A Knight of the Seven Kingdoms S01E06 The Morrow 720p AMZN WEB-DL DDP5 1 H 264-playWEB",
-                "btih": "28be7548cdc4b0c74d79da4ab059236df3540eae",
+                "id": 81,
+                "name": "A Knight Of The Seven Kingdoms S01e01-06 (720p Ita Eng Spa SubS) byMe7alh",
+                "btih": "1c32137af0dfffa4b64cf63ea5d9696efb3c2e92",
                 "resolution": "720",
-                "encoding": "264",
-                "gigabytes": 0.827233696,
+                "encoding": "none",
+                "gigabytes": 6.358800128,
                 "creation": "1970-01-01T00:00:00.000000000Z",
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 112751,
-                "uuploaders": 2921
+                "udownloaders": 126687,
+                "uuploaders": 5340
             },
             {
-                "id": 3,
-                "name": "[BEST-TORRENTS.COM] A.Knight.of.the.Seven.Kingdoms.S01E06.MULTi.2160p.HMAX.WEB-DL.DV.HDR.H265.DDP5.1.Atmos-K83",
-                "btih": "a88554ca084e2951a8e334c6a51e63d233f75cf7",
+                "id": 206,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.Il.domani.1080p.AMZN.WEB-DL.ITA.ENG.DDP5.1.H.265-G66.mkv",
+                "btih": "d0d390492114a230e95f087f38b1396a0559e202",
+                "resolution": "1080",
+                "encoding": "265",
+                "gigabytes": 1.426321794,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 125098,
+                "uuploaders": 2392
+            },
+            {
+                "id": 215,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.The.Morrow.1080p.AMZN.WEB-DL.DDP5.1.H.264-playWEB",
+                "btih": "e5ed1cce38ff9f85849cf1afcd21ca1815ee8f96",
+                "resolution": "1080",
+                "encoding": "264",
+                "gigabytes": 1.972957517,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 122889,
+                "uuploaders": 313
+            },
+            {
+                "id": 138,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01.1080p.WEBRip.DS4K.AV1.DDP5.1-dAV1nci",
+                "btih": "0688ae3cf71c59cff4165468bf45713fa6ed5966",
+                "resolution": "1080",
+                "encoding": "none",
+                "gigabytes": 3.019808327,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 121919,
+                "uuploaders": 4871
+            },
+            {
+                "id": 194,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.720p.ColdFilm.mkv",
+                "btih": "0b9c4ec8b8d97c44e9679b25edb4bbe921e76c27",
+                "resolution": "720",
+                "encoding": "none",
+                "gigabytes": 0.849855083,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 120760,
+                "uuploaders": 427
+            },
+            {
+                "id": 9,
+                "name": "[DEVIL-TORRENTS.PL] A.Knight.of.the.Seven.Kingdoms.Sezon01.MULTi.080p.AMZN.WEB-DL.H264.DDP5.1.Atmos-K83",
+                "btih": "4b981cf61a92e9585a0acf9ddf574eb5e52335e8",
+                "resolution": "1080",
+                "encoding": "264",
+                "gigabytes": 13.690603605,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 120312,
+                "uuploaders": 1260
+            },
+            {
+                "id": 199,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.720p.Subtitulado.Esp.SC.mp4",
+                "btih": "98224d57a6ba00a17b774f03e8de90df6a87b3fd",
+                "resolution": "720",
+                "encoding": "none",
+                "gigabytes": 0.333735653,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 120131,
+                "uuploaders": 743
+            },
+            {
+                "id": 241,
+                "name": "www.1TamilMV.earth - A Knight of the Seven Kingdoms S01E06 The Morrow 480p WEB-DL x264 (AAC 2.0 - 64kbps) [Tam + Tel + Hin] ESub.mkv",
+                "btih": "73b8531252c7aac469acfde9678efba29d46b957",
+                "resolution": "sd",
+                "encoding": "264",
+                "gigabytes": 0.132845055,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 120074,
+                "uuploaders": 667
+            },
+            {
+                "id": 24,
+                "name": "A Knight of the Seven Kingdoms (2026) Season 1  (S01E01-E06) (2160p HMAX WEB-DL DV HDR x265 10bit HEVC) (Audio Polish - English - MULTiSub) (elladajarek)",
+                "btih": "6bc6d5b098689ee661707a52502c3c4eb7fa854f",
                 "resolution": "2160",
                 "encoding": "265",
-                "gigabytes": 2.483514448,
+                "gigabytes": 22.68565843,
                 "creation": "1970-01-01T00:00:00.000000000Z",
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 111571,
-                "uuploaders": 531
+                "udownloaders": 119823,
+                "uuploaders": 942
+            },
+            {
+                "id": 233,
+                "name": "A.Knight.of.the.Seven.Kingdoms.WEB-DL.2160p.x265.[Hurtom]",
+                "btih": "b59fcb5657390bb5a2445f6207e17e98391536e8",
+                "resolution": "2160",
+                "encoding": "265",
+                "gigabytes": 23.450367381,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 118234,
+                "uuploaders": 1880
             },
             {
                 "id": 256,
@@ -56559,120 +56531,22 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 110850,
-                "uuploaders": 9499
+                "udownloaders": 117972,
+                "uuploaders": 10995
             },
             {
-                "id": 258,
-                "name": "www.UIndex.org    -    A Knight of the Seven Kingdoms S01E06 The Morrow 720p AMZN WEB-DL DDP5 1 Atmos H 264-FLUX",
-                "btih": "b9dac6d2b09ad32112d412d311cd64f25d8a6bfb",
+                "id": 260,
+                "name": "www.UIndex.org    -    A Knight of the Seven Kingdoms S01E06 The Morrow 720p AMZN WEB-DL DDP5 1 H 264-playWEB",
+                "btih": "28be7548cdc4b0c74d79da4ab059236df3540eae",
                 "resolution": "720",
                 "encoding": "264",
-                "gigabytes": 0.856656193,
+                "gigabytes": 0.827233696,
                 "creation": "1970-01-01T00:00:00.000000000Z",
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 110712,
-                "uuploaders": 1089
-            },
-            {
-                "id": 4,
-                "name": "[BEST-TORRENTS.COM] A.Knight.of.the.Seven.Kingdoms.S01E06.MULTi.720p.AMZN.WEB-DL.H264.DDP5.1.Atmos-K83",
-                "btih": "c1a922c319e3710d6001344f146e3cddf09bd466",
-                "resolution": "720",
-                "encoding": "264",
-                "gigabytes": 0.885345824,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 109240,
-                "uuploaders": 254
-            },
-            {
-                "id": 186,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.2160p.10bit.HDR.DV.WEBRip.6CH.x265.HEVC-PSA.mkv",
-                "btih": "f61230bec1e998763ea2f12f7a46d946e361a11b",
-                "resolution": "2160",
-                "encoding": "265",
-                "gigabytes": 0.855323823,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 107529,
-                "uuploaders": 1730
-            },
-            {
-                "id": 168,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01.WEB-DL.1080p.1WinStudio",
-                "btih": "ec0104a3c81f472cba69858eb7b17d2ae236d1b0",
-                "resolution": "1080",
-                "encoding": "none",
-                "gigabytes": 9.946768859,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 106576,
-                "uuploaders": 457
-            },
-            {
-                "id": 10,
-                "name": "[DEVIL-TORRENTS.PL] A.Knight.of.the.Seven.Kingdoms.Sezon01.MULTi.2160p.HMAX.WEB-DL.DV.HDR.H265.DDP5.1.Atmos-K83",
-                "btih": "919be1071a6fe453cbac4cafe75bd7f9b2d48685",
-                "resolution": "2160",
-                "encoding": "265",
-                "gigabytes": 22.679861486,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 105718,
-                "uuploaders": 1084
-            },
-            {
-                "id": 127,
-                "name": "A.Knight.of.the.Seven.Kingdoms.2026.S01.1080p.WEB-DL.10bit.HEVC.x265.DD5.1.RoSub-F1✰",
-                "btih": "3fabecdc9f408a5b31367f5d502f585aab54d7f7",
-                "resolution": "1080",
-                "encoding": "265",
-                "gigabytes": 3.252902239,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 105708,
-                "uuploaders": 728
-            },
-            {
-                "id": 225,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.VOSTFR.WEBRip.x264.mp4",
-                "btih": "c514416082d0fedec21f52e283cd74252c619967",
-                "resolution": "sd",
-                "encoding": "264",
-                "gigabytes": 0.22221319,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 105541,
-                "uuploaders": 2863
-            },
-            {
-                "id": 147,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01.400p.Dub.Ru.Ultradox",
-                "btih": "77a2c1a67992f49c7a0a2a7dbb6f12de0b20bca4",
-                "resolution": "sd",
-                "encoding": "none",
-                "gigabytes": 2.870863872,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 105427,
-                "uuploaders": 1893
+                "udownloaders": 117006,
+                "uuploaders": 2932
             },
             {
                 "id": 193,
@@ -56685,22 +56559,92 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 104818,
-                "uuploaders": 3134
+                "udownloaders": 115904,
+                "uuploaders": 3320
             },
             {
-                "id": 19,
-                "name": "[superseed.byethost7.com] A.Knight.of.the.Seven.Kingdoms.2025.S01E04.MULTi.1080p.AMZN.WEB-DL.H264.DDP5.1.Atmos-K83.mkv.ts",
-                "btih": "22d15050074552d1b81f9461b4fdd02ef45a0467",
-                "resolution": "1080",
-                "encoding": "264",
-                "gigabytes": 2.028217726,
+                "id": 3,
+                "name": "[BEST-TORRENTS.COM] A.Knight.of.the.Seven.Kingdoms.S01E06.MULTi.2160p.HMAX.WEB-DL.DV.HDR.H265.DDP5.1.Atmos-K83",
+                "btih": "a88554ca084e2951a8e334c6a51e63d233f75cf7",
+                "resolution": "2160",
+                "encoding": "265",
+                "gigabytes": 2.483514448,
                 "creation": "1970-01-01T00:00:00.000000000Z",
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 104413,
-                "uuploaders": 825
+                "udownloaders": 114743,
+                "uuploaders": 559
+            },
+            {
+                "id": 186,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.2160p.10bit.HDR.DV.WEBRip.6CH.x265.HEVC-PSA.mkv",
+                "btih": "f61230bec1e998763ea2f12f7a46d946e361a11b",
+                "resolution": "2160",
+                "encoding": "265",
+                "gigabytes": 0.855323823,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 114281,
+                "uuploaders": 1793
+            },
+            {
+                "id": 258,
+                "name": "www.UIndex.org    -    A Knight of the Seven Kingdoms S01E06 The Morrow 720p AMZN WEB-DL DDP5 1 Atmos H 264-FLUX",
+                "btih": "b9dac6d2b09ad32112d412d311cd64f25d8a6bfb",
+                "resolution": "720",
+                "encoding": "264",
+                "gigabytes": 0.856656193,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 114106,
+                "uuploaders": 1097
+            },
+            {
+                "id": 4,
+                "name": "[BEST-TORRENTS.COM] A.Knight.of.the.Seven.Kingdoms.S01E06.MULTi.720p.AMZN.WEB-DL.H264.DDP5.1.Atmos-K83",
+                "btih": "c1a922c319e3710d6001344f146e3cddf09bd466",
+                "resolution": "720",
+                "encoding": "264",
+                "gigabytes": 0.885345824,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 113400,
+                "uuploaders": 263
+            },
+            {
+                "id": 127,
+                "name": "A.Knight.of.the.Seven.Kingdoms.2026.S01.1080p.WEB-DL.10bit.HEVC.x265.DD5.1.RoSub-F1✰",
+                "btih": "3fabecdc9f408a5b31367f5d502f585aab54d7f7",
+                "resolution": "1080",
+                "encoding": "265",
+                "gigabytes": 3.252902239,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 112848,
+                "uuploaders": 769
+            },
+            {
+                "id": 168,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01.WEB-DL.1080p.1WinStudio",
+                "btih": "ec0104a3c81f472cba69858eb7b17d2ae236d1b0",
+                "resolution": "1080",
+                "encoding": "none",
+                "gigabytes": 9.946768859,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 112594,
+                "uuploaders": 475
             },
             {
                 "id": 245,
@@ -56713,22 +56657,36 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 101214,
-                "uuploaders": 584
+                "udownloaders": 112591,
+                "uuploaders": 665
             },
             {
-                "id": 135,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01.1080p.NewComers",
-                "btih": "07d59ff946c6fc04882e4c7f700f956ffb20a5e0",
-                "resolution": "1080",
-                "encoding": "none",
-                "gigabytes": 8.127621657,
+                "id": 225,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.VOSTFR.WEBRip.x264.mp4",
+                "btih": "c514416082d0fedec21f52e283cd74252c619967",
+                "resolution": "sd",
+                "encoding": "264",
+                "gigabytes": 0.22221319,
                 "creation": "1970-01-01T00:00:00.000000000Z",
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 101101,
-                "uuploaders": 969
+                "udownloaders": 110699,
+                "uuploaders": 2939
+            },
+            {
+                "id": 10,
+                "name": "[DEVIL-TORRENTS.PL] A.Knight.of.the.Seven.Kingdoms.Sezon01.MULTi.2160p.HMAX.WEB-DL.DV.HDR.H265.DDP5.1.Atmos-K83",
+                "btih": "919be1071a6fe453cbac4cafe75bd7f9b2d48685",
+                "resolution": "2160",
+                "encoding": "265",
+                "gigabytes": 22.679861486,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 109910,
+                "uuploaders": 1116
             },
             {
                 "id": 230,
@@ -56741,8 +56699,50 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 100977,
-                "uuploaders": 386
+                "udownloaders": 109132,
+                "uuploaders": 400
+            },
+            {
+                "id": 19,
+                "name": "[superseed.byethost7.com] A.Knight.of.the.Seven.Kingdoms.2025.S01E04.MULTi.1080p.AMZN.WEB-DL.H264.DDP5.1.Atmos-K83.mkv.ts",
+                "btih": "22d15050074552d1b81f9461b4fdd02ef45a0467",
+                "resolution": "1080",
+                "encoding": "264",
+                "gigabytes": 2.028217726,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 108791,
+                "uuploaders": 890
+            },
+            {
+                "id": 147,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01.400p.Dub.Ru.Ultradox",
+                "btih": "77a2c1a67992f49c7a0a2a7dbb6f12de0b20bca4",
+                "resolution": "sd",
+                "encoding": "none",
+                "gigabytes": 2.870863872,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 108508,
+                "uuploaders": 1951
+            },
+            {
+                "id": 135,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01.1080p.NewComers",
+                "btih": "07d59ff946c6fc04882e4c7f700f956ffb20a5e0",
+                "resolution": "1080",
+                "encoding": "none",
+                "gigabytes": 8.127621657,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 105722,
+                "uuploaders": 1081
             },
             {
                 "id": 8,
@@ -56755,8 +56755,8 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 100939,
-                "uuploaders": 1061
+                "udownloaders": 105478,
+                "uuploaders": 1073
             },
             {
                 "id": 198,
@@ -56769,22 +56769,8 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 100469,
-                "uuploaders": 3063
-            },
-            {
-                "id": 139,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01.1080p.WEBRip.x265-KONTRAST",
-                "btih": "22d747550bed52804dae9051e06da63645621b77",
-                "resolution": "1080",
-                "encoding": "265",
-                "gigabytes": 5.899533468,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 100430,
-                "uuploaders": 4054
+                "udownloaders": 104355,
+                "uuploaders": 3126
             },
             {
                 "id": 202,
@@ -56797,78 +56783,22 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 97532,
-                "uuploaders": 572
+                "udownloaders": 103247,
+                "uuploaders": 582
             },
             {
-                "id": 11,
-                "name": "[DEVIL-TORRENTS.PL] A.Knight.of.the.Seven.Kingdoms.Sezon01.MULTi.720p.AMZN.WEB-DL.H264.DDP5.1.Atmos-K83",
-                "btih": "46d7eb43b488433d405b75fcb6590613f1a4f1a3",
-                "resolution": "720",
-                "encoding": "264",
-                "gigabytes": 6.112386105,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 95974,
-                "uuploaders": 992
-            },
-            {
-                "id": 120,
-                "name": "A Knight Of The Seven Kingdoms St.01 Ep.01-06",
-                "btih": "50a667852c6bd580db356a8e9e9a463d7044ccc8",
-                "resolution": "sd",
-                "encoding": "none",
-                "gigabytes": 2.514086982,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 95927,
-                "uuploaders": 1146
-            },
-            {
-                "id": 30,
-                "name": "A Knight of the Seven Kingdoms 1 - LostFilm.TV",
-                "btih": "176bd8b330b480ecdb7d7715ff4bfaa39f454aab",
-                "resolution": "720",
-                "encoding": "none",
-                "gigabytes": 3.243280384,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 95874,
-                "uuploaders": 1849
-            },
-            {
-                "id": 218,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.The.Morrow.2160p.HMAX.WEB-DL.ENG.Atmos.ITA.DDP5.1.H265-TheBlackKing.mkv",
-                "btih": "b605457963826faf9ae0b07da76c3308b78c0b1c",
-                "resolution": "2160",
-                "encoding": "265",
-                "gigabytes": 1.898478482,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 93297,
-                "uuploaders": 5119
-            },
-            {
-                "id": 118,
-                "name": "A Knight of the Seven Kingdoms Season 01",
-                "btih": "c7c897c8cfc1996d7bc261eb2f1ea746753ab721",
+                "id": 139,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01.1080p.WEBRip.x265-KONTRAST",
+                "btih": "22d747550bed52804dae9051e06da63645621b77",
                 "resolution": "1080",
-                "encoding": "none",
-                "gigabytes": 14.28894501,
+                "encoding": "265",
+                "gigabytes": 5.899533468,
                 "creation": "1970-01-01T00:00:00.000000000Z",
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 92784,
-                "uuploaders": 3582
+                "udownloaders": 102862,
+                "uuploaders": 4235
             },
             {
                 "id": 252,
@@ -56881,8 +56811,50 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 92535,
-                "uuploaders": 2614
+                "udownloaders": 101949,
+                "uuploaders": 2639
+            },
+            {
+                "id": 11,
+                "name": "[DEVIL-TORRENTS.PL] A.Knight.of.the.Seven.Kingdoms.Sezon01.MULTi.720p.AMZN.WEB-DL.H264.DDP5.1.Atmos-K83",
+                "btih": "46d7eb43b488433d405b75fcb6590613f1a4f1a3",
+                "resolution": "720",
+                "encoding": "264",
+                "gigabytes": 6.112386105,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 99228,
+                "uuploaders": 1004
+            },
+            {
+                "id": 120,
+                "name": "A Knight Of The Seven Kingdoms St.01 Ep.01-06",
+                "btih": "50a667852c6bd580db356a8e9e9a463d7044ccc8",
+                "resolution": "sd",
+                "encoding": "none",
+                "gigabytes": 2.514086982,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 98808,
+                "uuploaders": 1172
+            },
+            {
+                "id": 30,
+                "name": "A Knight of the Seven Kingdoms 1 - LostFilm.TV",
+                "btih": "176bd8b330b480ecdb7d7715ff4bfaa39f454aab",
+                "resolution": "720",
+                "encoding": "none",
+                "gigabytes": 3.243280384,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 98528,
+                "uuploaders": 1946
             },
             {
                 "id": 72,
@@ -56895,8 +56867,8 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 91718,
-                "uuploaders": 733
+                "udownloaders": 98035,
+                "uuploaders": 801
             },
             {
                 "id": 166,
@@ -56909,22 +56881,36 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 88386,
-                "uuploaders": 2477
+                "udownloaders": 97254,
+                "uuploaders": 2522
             },
             {
-                "id": 251,
-                "name": "www.UIndex.org    -    A Knight Of The Seven Kingdoms S01E06 720p WEB H264-JFF",
-                "btih": "a4cd526b2778b0190dde7ab9b3da30623005ed7f",
-                "resolution": "720",
-                "encoding": "264",
-                "gigabytes": 1.059791871,
+                "id": 218,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.The.Morrow.2160p.HMAX.WEB-DL.ENG.Atmos.ITA.DDP5.1.H265-TheBlackKing.mkv",
+                "btih": "b605457963826faf9ae0b07da76c3308b78c0b1c",
+                "resolution": "2160",
+                "encoding": "265",
+                "gigabytes": 1.898478482,
                 "creation": "1970-01-01T00:00:00.000000000Z",
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 87335,
-                "uuploaders": 3660
+                "udownloaders": 96033,
+                "uuploaders": 5408
+            },
+            {
+                "id": 118,
+                "name": "A Knight of the Seven Kingdoms Season 01",
+                "btih": "c7c897c8cfc1996d7bc261eb2f1ea746753ab721",
+                "resolution": "1080",
+                "encoding": "none",
+                "gigabytes": 14.28894501,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 95346,
+                "uuploaders": 3666
             },
             {
                 "id": 2,
@@ -56937,22 +56923,8 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 86811,
-                "uuploaders": 288
-            },
-            {
-                "id": 144,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01.2160p.2026.2160p.WEB-DL.HDR.H.265.Master5",
-                "btih": "8013786286776aa949bb1bb6838528d9f3b2bf88",
-                "resolution": "2160",
-                "encoding": "265",
-                "gigabytes": 24.704016674,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 86178,
-                "uuploaders": 2083
+                "udownloaders": 94213,
+                "uuploaders": 297
             },
             {
                 "id": 125,
@@ -56965,50 +56937,22 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 86142,
-                "uuploaders": 892
+                "udownloaders": 94105,
+                "uuploaders": 954
             },
             {
-                "id": 126,
-                "name": "A.Knight.Of.The.Seven.Kingdoms.1x06.Il.Domani.ITA.HMAX.WEB-DLRip.x264-UBi.mkv",
-                "btih": "cf6183cfd4e386b7436311b1ed21ddc77e77a671",
-                "resolution": "sd",
-                "encoding": "264",
-                "gigabytes": 0.371348141,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 85668,
-                "uuploaders": 867
-            },
-            {
-                "id": 20,
-                "name": "[superseed.byethost7.com] A.Knight.of.the.Seven.Kingdoms.2025.S01E06.MULTi.1080p.AMZN.WEB-DL.H264.DDP5.1.Atmos-K83.mkv.ts",
-                "btih": "8b5cca8291c0c05f77b16bee032fa6dd07cf4ac1",
-                "resolution": "1080",
-                "encoding": "264",
-                "gigabytes": 2.031049977,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": false,
-                "i2p": false,
-                "udownloaders": 84665,
-                "uuploaders": 509
-            },
-            {
-                "id": 5,
-                "name": "[BEST-TORRENTS.COM] A.Knight.of.the.Seven.Kingdoms.Sezon01.MULTi.2160p.HMAX.WEB-DL.DV.HDR.H265.DDP5.1.Atmos-K83",
-                "btih": "387959d8b2b517eeca7eaf97f07113b1849e053e",
+                "id": 144,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01.2160p.2026.2160p.WEB-DL.HDR.H.265.Master5",
+                "btih": "8013786286776aa949bb1bb6838528d9f3b2bf88",
                 "resolution": "2160",
                 "encoding": "265",
-                "gigabytes": 22.679860559,
+                "gigabytes": 24.704016674,
                 "creation": "1970-01-01T00:00:00.000000000Z",
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 83144,
-                "uuploaders": 634
+                "udownloaders": 90180,
+                "uuploaders": 2136
             },
             {
                 "id": 259,
@@ -57021,8 +56965,64 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 82072,
-                "uuploaders": 2359
+                "udownloaders": 89880,
+                "uuploaders": 2391
+            },
+            {
+                "id": 251,
+                "name": "www.UIndex.org    -    A Knight Of The Seven Kingdoms S01E06 720p WEB H264-JFF",
+                "btih": "a4cd526b2778b0190dde7ab9b3da30623005ed7f",
+                "resolution": "720",
+                "encoding": "264",
+                "gigabytes": 1.059791871,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 89633,
+                "uuploaders": 3680
+            },
+            {
+                "id": 126,
+                "name": "A.Knight.Of.The.Seven.Kingdoms.1x06.Il.Domani.ITA.HMAX.WEB-DLRip.x264-UBi.mkv",
+                "btih": "cf6183cfd4e386b7436311b1ed21ddc77e77a671",
+                "resolution": "sd",
+                "encoding": "264",
+                "gigabytes": 0.371348141,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 88720,
+                "uuploaders": 892
+            },
+            {
+                "id": 5,
+                "name": "[BEST-TORRENTS.COM] A.Knight.of.the.Seven.Kingdoms.Sezon01.MULTi.2160p.HMAX.WEB-DL.DV.HDR.H265.DDP5.1.Atmos-K83",
+                "btih": "387959d8b2b517eeca7eaf97f07113b1849e053e",
+                "resolution": "2160",
+                "encoding": "265",
+                "gigabytes": 22.679860559,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 88225,
+                "uuploaders": 652
+            },
+            {
+                "id": 20,
+                "name": "[superseed.byethost7.com] A.Knight.of.the.Seven.Kingdoms.2025.S01E06.MULTi.1080p.AMZN.WEB-DL.H264.DDP5.1.Atmos-K83.mkv.ts",
+                "btih": "8b5cca8291c0c05f77b16bee032fa6dd07cf4ac1",
+                "resolution": "1080",
+                "encoding": "264",
+                "gigabytes": 2.031049977,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": false,
+                "i2p": false,
+                "udownloaders": 86780,
+                "uuploaders": 516
             },
             {
                 "id": 134,
@@ -57035,8 +57035,8 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 81159,
-                "uuploaders": 606
+                "udownloaders": 84404,
+                "uuploaders": 636
             },
             {
                 "id": 261,
@@ -57049,8 +57049,8 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 70878,
-                "uuploaders": 2770
+                "udownloaders": 77332,
+                "uuploaders": 2839
             },
             {
                 "id": 178,
@@ -57063,8 +57063,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 57662,
-                "uuploaders": 12396
+                "udownloaders": 59226,
+                "uuploaders": 12743
             },
             {
                 "id": 238,
@@ -57077,8 +57077,8 @@
                 "ssl": false,
                 "private": false,
                 "i2p": false,
-                "udownloaders": 24057,
-                "uuploaders": 192
+                "udownloaders": 31612,
+                "uuploaders": 230
             },
             {
                 "id": 174,
@@ -57091,8 +57091,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 17651,
-                "uuploaders": 4304
+                "udownloaders": 18086,
+                "uuploaders": 4390
             },
             {
                 "id": 216,
@@ -57105,8 +57105,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 16388,
-                "uuploaders": 3581
+                "udownloaders": 16811,
+                "uuploaders": 3708
             },
             {
                 "id": 201,
@@ -57119,22 +57119,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 12229,
-                "uuploaders": 3996
-            },
-            {
-                "id": 58,
-                "name": "A Knight of the Seven Kingdoms S01 2160p HMAX WEB-DL DDP5 1 Atmos DV HDR H 265-FLUX [IPT]",
-                "btih": "efcc0ac6eacedade9a70034e6d44bc35809248a8",
-                "resolution": "2160",
-                "encoding": "265",
-                "gigabytes": 22.486333789,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": true,
-                "i2p": false,
-                "udownloaders": 7407,
-                "uuploaders": 2247
+                "udownloaders": 12454,
+                "uuploaders": 4147
             },
             {
                 "id": 46,
@@ -57147,8 +57133,22 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 7331,
-                "uuploaders": 2170
+                "udownloaders": 7666,
+                "uuploaders": 2274
+            },
+            {
+                "id": 58,
+                "name": "A Knight of the Seven Kingdoms S01 2160p HMAX WEB-DL DDP5 1 Atmos DV HDR H 265-FLUX [IPT]",
+                "btih": "efcc0ac6eacedade9a70034e6d44bc35809248a8",
+                "resolution": "2160",
+                "encoding": "265",
+                "gigabytes": 22.486333789,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": true,
+                "i2p": false,
+                "udownloaders": 7660,
+                "uuploaders": 2353
             },
             {
                 "id": 103,
@@ -57161,8 +57161,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 7208,
-                "uuploaders": 2213
+                "udownloaders": 7309,
+                "uuploaders": 2252
             },
             {
                 "id": 51,
@@ -57175,8 +57175,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 5719,
-                "uuploaders": 1759
+                "udownloaders": 5933,
+                "uuploaders": 1856
             },
             {
                 "id": 97,
@@ -57189,8 +57189,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 4928,
-                "uuploaders": 2019
+                "udownloaders": 4996,
+                "uuploaders": 2035
             },
             {
                 "id": 82,
@@ -57203,22 +57203,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 4661,
-                "uuploaders": 1341
-            },
-            {
-                "id": 78,
-                "name": "A Knight of the Seven Kingdoms S01 MULTi VF2 HDR DV 2160p WEB H 265-TFA [IPT]",
-                "btih": "7c6d9f4907d8284c033e608ed2b56834f2401e34",
-                "resolution": "2160",
-                "encoding": "265",
-                "gigabytes": 23.97121451,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": true,
-                "i2p": false,
-                "udownloaders": 3702,
-                "uuploaders": 1040
+                "udownloaders": 4814,
+                "uuploaders": 1400
             },
             {
                 "id": 90,
@@ -57231,8 +57217,22 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 3628,
-                "uuploaders": 877
+                "udownloaders": 3829,
+                "uuploaders": 936
+            },
+            {
+                "id": 78,
+                "name": "A Knight of the Seven Kingdoms S01 MULTi VF2 HDR DV 2160p WEB H 265-TFA [IPT]",
+                "btih": "7c6d9f4907d8284c033e608ed2b56834f2401e34",
+                "resolution": "2160",
+                "encoding": "265",
+                "gigabytes": 23.97121451,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": true,
+                "i2p": false,
+                "udownloaders": 3810,
+                "uuploaders": 1083
             },
             {
                 "id": 50,
@@ -57245,8 +57245,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 3589,
-                "uuploaders": 1030
+                "udownloaders": 3707,
+                "uuploaders": 1075
             },
             {
                 "id": 36,
@@ -57259,8 +57259,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 3515,
-                "uuploaders": 916
+                "udownloaders": 3617,
+                "uuploaders": 942
             },
             {
                 "id": 88,
@@ -57273,8 +57273,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 3154,
-                "uuploaders": 897
+                "udownloaders": 3226,
+                "uuploaders": 933
             },
             {
                 "id": 109,
@@ -57287,8 +57287,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 3136,
-                "uuploaders": 1726
+                "udownloaders": 3208,
+                "uuploaders": 1756
             },
             {
                 "id": 39,
@@ -57301,8 +57301,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 2763,
-                "uuploaders": 873
+                "udownloaders": 2837,
+                "uuploaders": 887
             },
             {
                 "id": 140,
@@ -57315,8 +57315,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 2577,
-                "uuploaders": 683
+                "udownloaders": 2668,
+                "uuploaders": 709
             },
             {
                 "id": 195,
@@ -57329,8 +57329,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 2490,
-                "uuploaders": 760
+                "udownloaders": 2624,
+                "uuploaders": 788
             },
             {
                 "id": 66,
@@ -57343,8 +57343,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 2427,
-                "uuploaders": 1042
+                "udownloaders": 2534,
+                "uuploaders": 1095
             },
             {
                 "id": 106,
@@ -57357,8 +57357,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 2393,
-                "uuploaders": 749
+                "udownloaders": 2428,
+                "uuploaders": 761
             },
             {
                 "id": 35,
@@ -57371,8 +57371,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 2285,
-                "uuploaders": 748
+                "udownloaders": 2378,
+                "uuploaders": 773
             },
             {
                 "id": 227,
@@ -57385,8 +57385,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 2206,
-                "uuploaders": 725
+                "udownloaders": 2318,
+                "uuploaders": 753
             },
             {
                 "id": 224,
@@ -57399,8 +57399,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 2192,
-                "uuploaders": 673
+                "udownloaders": 2235,
+                "uuploaders": 693
             },
             {
                 "id": 212,
@@ -57413,8 +57413,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 2136,
-                "uuploaders": 575
+                "udownloaders": 2163,
+                "uuploaders": 591
             },
             {
                 "id": 86,
@@ -57427,22 +57427,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 2096,
-                "uuploaders": 671
-            },
-            {
-                "id": 104,
-                "name": "A Knight of the Seven Kingdoms S01E06 The Morrow 2160p HMAX WEB-DL DDP5 1 Atmos DV HDR H 265-Kitsune [IPT]",
-                "btih": "b0ff8144e415852d15727bf8f9671fe53ee82141",
-                "resolution": "2160",
-                "encoding": "265",
-                "gigabytes": 2.425392574,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": true,
-                "i2p": false,
-                "udownloaders": 2049,
-                "uuploaders": 792
+                "udownloaders": 2120,
+                "uuploaders": 680
             },
             {
                 "id": 99,
@@ -57455,8 +57441,22 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 2047,
-                "uuploaders": 655
+                "udownloaders": 2094,
+                "uuploaders": 670
+            },
+            {
+                "id": 104,
+                "name": "A Knight of the Seven Kingdoms S01E06 The Morrow 2160p HMAX WEB-DL DDP5 1 Atmos DV HDR H 265-Kitsune [IPT]",
+                "btih": "b0ff8144e415852d15727bf8f9671fe53ee82141",
+                "resolution": "2160",
+                "encoding": "265",
+                "gigabytes": 2.425392574,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": true,
+                "i2p": false,
+                "udownloaders": 2064,
+                "uuploaders": 802
             },
             {
                 "id": 79,
@@ -57469,22 +57469,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 1903,
-                "uuploaders": 717
-            },
-            {
-                "id": 208,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.MULTI.1080p.WEB.H264-HiggsBoson [IPT]",
-                "btih": "c2c08a9191a6d91eb515ded2c811e143747431b6",
-                "resolution": "1080",
-                "encoding": "264",
-                "gigabytes": 2.130638631,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": true,
-                "i2p": false,
-                "udownloaders": 1850,
-                "uuploaders": 810
+                "udownloaders": 1920,
+                "uuploaders": 733
             },
             {
                 "id": 47,
@@ -57497,22 +57483,22 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 1827,
-                "uuploaders": 649
+                "udownloaders": 1909,
+                "uuploaders": 665
             },
             {
-                "id": 100,
-                "name": "A Knight of the Seven Kingdoms S01E06 The Morrow 2160p HMAX WEB-DL DDP5 1 Atmos DoVi HDR H 265-playWEB [IPT]",
-                "btih": "c1163416fc9371970d2079181dcfc4696da929e9",
-                "resolution": "2160",
-                "encoding": "265",
-                "gigabytes": 2.425457897,
+                "id": 208,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.MULTI.1080p.WEB.H264-HiggsBoson [IPT]",
+                "btih": "c2c08a9191a6d91eb515ded2c811e143747431b6",
+                "resolution": "1080",
+                "encoding": "264",
+                "gigabytes": 2.130638631,
                 "creation": "1970-01-01T00:00:00.000000000Z",
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 1492,
-                "uuploaders": 562
+                "udownloaders": 1903,
+                "uuploaders": 832
             },
             {
                 "id": 187,
@@ -57525,8 +57511,22 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 1492,
-                "uuploaders": 571
+                "udownloaders": 1542,
+                "uuploaders": 593
+            },
+            {
+                "id": 100,
+                "name": "A Knight of the Seven Kingdoms S01E06 The Morrow 2160p HMAX WEB-DL DDP5 1 Atmos DoVi HDR H 265-playWEB [IPT]",
+                "btih": "c1163416fc9371970d2079181dcfc4696da929e9",
+                "resolution": "2160",
+                "encoding": "265",
+                "gigabytes": 2.425457897,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": true,
+                "i2p": false,
+                "udownloaders": 1538,
+                "uuploaders": 596
             },
             {
                 "id": 130,
@@ -57539,22 +57539,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 1451,
-                "uuploaders": 504
-            },
-            {
-                "id": 222,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.The.Morrow.720p.HEVC.x265-MeGusta [IPT]",
-                "btih": "1d7f8f36878e0a08852e07cf6f46757ca20b2252",
-                "resolution": "720",
-                "encoding": "265",
-                "gigabytes": 0.291644651,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": true,
-                "i2p": false,
-                "udownloaders": 1435,
-                "uuploaders": 522
+                "udownloaders": 1504,
+                "uuploaders": 514
             },
             {
                 "id": 91,
@@ -57567,22 +57553,22 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 1384,
-                "uuploaders": 461
+                "udownloaders": 1489,
+                "uuploaders": 468
             },
             {
-                "id": 37,
-                "name": "A Knight of the Seven Kingdoms 2026 S01 Complete 1080p HMAX WEB-DL H 265 10bit DDP5 1 Atmos-UBWEB [IPT]",
-                "btih": "bc2f7fa8bc8f3d8b42b3d03e2d314742e0987ea8",
-                "resolution": "1080",
+                "id": 222,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.The.Morrow.720p.HEVC.x265-MeGusta [IPT]",
+                "btih": "1d7f8f36878e0a08852e07cf6f46757ca20b2252",
+                "resolution": "720",
                 "encoding": "265",
-                "gigabytes": 5.584484846,
+                "gigabytes": 0.291644651,
                 "creation": "1970-01-01T00:00:00.000000000Z",
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 1364,
-                "uuploaders": 463
+                "udownloaders": 1455,
+                "uuploaders": 534
             },
             {
                 "id": 172,
@@ -57595,8 +57581,22 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 1327,
-                "uuploaders": 382
+                "udownloaders": 1451,
+                "uuploaders": 386
+            },
+            {
+                "id": 37,
+                "name": "A Knight of the Seven Kingdoms 2026 S01 Complete 1080p HMAX WEB-DL H 265 10bit DDP5 1 Atmos-UBWEB [IPT]",
+                "btih": "bc2f7fa8bc8f3d8b42b3d03e2d314742e0987ea8",
+                "resolution": "1080",
+                "encoding": "265",
+                "gigabytes": 5.584484846,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": true,
+                "i2p": false,
+                "udownloaders": 1392,
+                "uuploaders": 476
             },
             {
                 "id": 183,
@@ -57609,8 +57609,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 1325,
-                "uuploaders": 667
+                "udownloaders": 1372,
+                "uuploaders": 689
             },
             {
                 "id": 98,
@@ -57623,8 +57623,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 1302,
-                "uuploaders": 407
+                "udownloaders": 1317,
+                "uuploaders": 413
             },
             {
                 "id": 87,
@@ -57637,22 +57637,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 1256,
-                "uuploaders": 514
-            },
-            {
-                "id": 34,
-                "name": "A Knight of the Seven Kingdoms 2026 S01 2160p HBOMax WEB-DL HEVC 10bit DV DDP5 1 Atmos 3Audios-QHstudIo [IPT]",
-                "btih": "0ecb24695632d417257e8c834b9dc11f324fd2ca",
-                "resolution": "2160",
-                "encoding": "none",
-                "gigabytes": 23.195459121,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": true,
-                "i2p": false,
-                "udownloaders": 1212,
-                "uuploaders": 672
+                "udownloaders": 1276,
+                "uuploaders": 522
             },
             {
                 "id": 49,
@@ -57665,8 +57651,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 1195,
-                "uuploaders": 591
+                "udownloaders": 1258,
+                "uuploaders": 609
             },
             {
                 "id": 56,
@@ -57679,8 +57665,22 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 1176,
-                "uuploaders": 505
+                "udownloaders": 1250,
+                "uuploaders": 520
+            },
+            {
+                "id": 34,
+                "name": "A Knight of the Seven Kingdoms 2026 S01 2160p HBOMax WEB-DL HEVC 10bit DV DDP5 1 Atmos 3Audios-QHstudIo [IPT]",
+                "btih": "0ecb24695632d417257e8c834b9dc11f324fd2ca",
+                "resolution": "2160",
+                "encoding": "none",
+                "gigabytes": 23.195459121,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": true,
+                "i2p": false,
+                "udownloaders": 1236,
+                "uuploaders": 691
             },
             {
                 "id": 38,
@@ -57693,8 +57693,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 1132,
-                "uuploaders": 556
+                "udownloaders": 1166,
+                "uuploaders": 568
             },
             {
                 "id": 89,
@@ -57707,8 +57707,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 1076,
-                "uuploaders": 277
+                "udownloaders": 1087,
+                "uuploaders": 284
             },
             {
                 "id": 112,
@@ -57721,8 +57721,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 1026,
-                "uuploaders": 382
+                "udownloaders": 1081,
+                "uuploaders": 388
             },
             {
                 "id": 189,
@@ -57735,22 +57735,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 1016,
-                "uuploaders": 326
-            },
-            {
-                "id": 223,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.The.Morrow.AAC.MP4-Mobile [IPT]",
-                "btih": "f57b5e76613bb86c50a077323694ed0f3a07b256",
-                "resolution": "sd",
-                "encoding": "none",
-                "gigabytes": 0.109840593,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": true,
-                "i2p": false,
-                "udownloaders": 980,
-                "uuploaders": 450
+                "udownloaders": 1027,
+                "uuploaders": 336
             },
             {
                 "id": 59,
@@ -57763,8 +57749,22 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 963,
-                "uuploaders": 484
+                "udownloaders": 1008,
+                "uuploaders": 498
+            },
+            {
+                "id": 223,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.The.Morrow.AAC.MP4-Mobile [IPT]",
+                "btih": "f57b5e76613bb86c50a077323694ed0f3a07b256",
+                "resolution": "sd",
+                "encoding": "none",
+                "gigabytes": 0.109840593,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": true,
+                "i2p": false,
+                "udownloaders": 1007,
+                "uuploaders": 457
             },
             {
                 "id": 105,
@@ -57777,22 +57777,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 860,
-                "uuploaders": 501
-            },
-            {
-                "id": 211,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.MULTI.AAC.MP4-Mobile [IPT]",
-                "btih": "e330d8b3ea3af95ba9e5f0e7525ca03fc91148f3",
-                "resolution": "sd",
-                "encoding": "none",
-                "gigabytes": 0.109921389,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": true,
-                "i2p": false,
-                "udownloaders": 820,
-                "uuploaders": 314
+                "udownloaders": 871,
+                "uuploaders": 511
             },
             {
                 "id": 48,
@@ -57805,8 +57791,22 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 800,
-                "uuploaders": 413
+                "udownloaders": 848,
+                "uuploaders": 423
+            },
+            {
+                "id": 211,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.MULTI.AAC.MP4-Mobile [IPT]",
+                "btih": "e330d8b3ea3af95ba9e5f0e7525ca03fc91148f3",
+                "resolution": "sd",
+                "encoding": "none",
+                "gigabytes": 0.109921389,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": true,
+                "i2p": false,
+                "udownloaders": 838,
+                "uuploaders": 325
             },
             {
                 "id": 101,
@@ -57819,22 +57819,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 762,
-                "uuploaders": 389
-            },
-            {
-                "id": 62,
-                "name": "A Knight of the Seven Kingdoms S01 2160p HMAX WEB-DL DDP5 1 H 265-NTb [IPT]",
-                "btih": "74abdff2127f2941222c935c43ebabf6dd25b083",
-                "resolution": "2160",
-                "encoding": "265",
-                "gigabytes": 13.848215005,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": true,
-                "i2p": false,
-                "udownloaders": 732,
-                "uuploaders": 367
+                "udownloaders": 763,
+                "uuploaders": 391
             },
             {
                 "id": 68,
@@ -57847,8 +57833,22 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 726,
-                "uuploaders": 415
+                "udownloaders": 742,
+                "uuploaders": 426
+            },
+            {
+                "id": 62,
+                "name": "A Knight of the Seven Kingdoms S01 2160p HMAX WEB-DL DDP5 1 H 265-NTb [IPT]",
+                "btih": "74abdff2127f2941222c935c43ebabf6dd25b083",
+                "resolution": "2160",
+                "encoding": "265",
+                "gigabytes": 13.848215005,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": true,
+                "i2p": false,
+                "udownloaders": 741,
+                "uuploaders": 378
             },
             {
                 "id": 111,
@@ -57861,22 +57861,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 699,
-                "uuploaders": 238
-            },
-            {
-                "id": 96,
-                "name": "A Knight of the Seven Kingdoms S01E06 The Morrow 1080p AMZN WEB-DL DDP5 1 Atmos H 264-Kitsune [IPT]",
-                "btih": "bf0c1e33c6ec63a889a84f3ac3190f6f37463250",
-                "resolution": "1080",
-                "encoding": "264",
-                "gigabytes": 1.972927588,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": true,
-                "i2p": false,
-                "udownloaders": 659,
-                "uuploaders": 350
+                "udownloaders": 701,
+                "uuploaders": 242
             },
             {
                 "id": 52,
@@ -57889,8 +57875,22 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 658,
-                "uuploaders": 247
+                "udownloaders": 689,
+                "uuploaders": 260
+            },
+            {
+                "id": 96,
+                "name": "A Knight of the Seven Kingdoms S01E06 The Morrow 1080p AMZN WEB-DL DDP5 1 Atmos H 264-Kitsune [IPT]",
+                "btih": "bf0c1e33c6ec63a889a84f3ac3190f6f37463250",
+                "resolution": "1080",
+                "encoding": "264",
+                "gigabytes": 1.972927588,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": true,
+                "i2p": false,
+                "udownloaders": 666,
+                "uuploaders": 355
             },
             {
                 "id": 61,
@@ -57903,8 +57903,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 635,
-                "uuploaders": 353
+                "udownloaders": 654,
+                "uuploaders": 368
             },
             {
                 "id": 210,
@@ -57917,8 +57917,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 621,
-                "uuploaders": 272
+                "udownloaders": 629,
+                "uuploaders": 278
             },
             {
                 "id": 69,
@@ -57931,22 +57931,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 602,
-                "uuploaders": 267
-            },
-            {
-                "id": 115,
-                "name": "A Knight of the Seven Kingdoms S01E06 The Morrow 720p HMAX WEB-DL DDP5 1 H 264-NTb [IPT]",
-                "btih": "f6046c8bca663f2742d4a533602adf06bc536a9d",
-                "resolution": "720",
-                "encoding": "264",
-                "gigabytes": 0.690935493,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": true,
-                "i2p": false,
-                "udownloaders": 569,
-                "uuploaders": 243
+                "udownloaders": 619,
+                "uuploaders": 285
             },
             {
                 "id": 110,
@@ -57959,8 +57945,22 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 562,
-                "uuploaders": 279
+                "udownloaders": 577,
+                "uuploaders": 285
+            },
+            {
+                "id": 115,
+                "name": "A Knight of the Seven Kingdoms S01E06 The Morrow 720p HMAX WEB-DL DDP5 1 H 264-NTb [IPT]",
+                "btih": "f6046c8bca663f2742d4a533602adf06bc536a9d",
+                "resolution": "720",
+                "encoding": "264",
+                "gigabytes": 0.690935493,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": true,
+                "i2p": false,
+                "udownloaders": 575,
+                "uuploaders": 245
             },
             {
                 "id": 64,
@@ -57973,8 +57973,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 545,
-                "uuploaders": 314
+                "udownloaders": 557,
+                "uuploaders": 322
             },
             {
                 "id": 45,
@@ -57987,8 +57987,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 542,
-                "uuploaders": 342
+                "udownloaders": 553,
+                "uuploaders": 352
             },
             {
                 "id": 53,
@@ -58001,8 +58001,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 536,
-                "uuploaders": 316
+                "udownloaders": 544,
+                "uuploaders": 322
             },
             {
                 "id": 108,
@@ -58015,22 +58015,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 482,
-                "uuploaders": 159
-            },
-            {
-                "id": 200,
-                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.AAC.MP4-Mobile [IPT]",
-                "btih": "25c3aee3b7f5bbe28edfd88ab7bfdab04d60992e",
-                "resolution": "sd",
-                "encoding": "none",
-                "gigabytes": 0.109869148,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": true,
-                "i2p": false,
-                "udownloaders": 475,
-                "uuploaders": 240
+                "udownloaders": 497,
+                "uuploaders": 162
             },
             {
                 "id": 32,
@@ -58043,8 +58029,22 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 473,
-                "uuploaders": 309
+                "udownloaders": 483,
+                "uuploaders": 317
+            },
+            {
+                "id": 200,
+                "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.AAC.MP4-Mobile [IPT]",
+                "btih": "25c3aee3b7f5bbe28edfd88ab7bfdab04d60992e",
+                "resolution": "sd",
+                "encoding": "none",
+                "gigabytes": 0.109869148,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": true,
+                "i2p": false,
+                "udownloaders": 481,
+                "uuploaders": 242
             },
             {
                 "id": 94,
@@ -58057,8 +58057,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 469,
-                "uuploaders": 192
+                "udownloaders": 470,
+                "uuploaders": 194
             },
             {
                 "id": 107,
@@ -58071,8 +58071,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 444,
-                "uuploaders": 263
+                "udownloaders": 451,
+                "uuploaders": 271
             },
             {
                 "id": 153,
@@ -58085,8 +58085,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 440,
-                "uuploaders": 356
+                "udownloaders": 447,
+                "uuploaders": 363
             },
             {
                 "id": 33,
@@ -58099,8 +58099,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 426,
-                "uuploaders": 227
+                "udownloaders": 434,
+                "uuploaders": 229
             },
             {
                 "id": 114,
@@ -58113,8 +58113,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 421,
-                "uuploaders": 243
+                "udownloaders": 423,
+                "uuploaders": 245
             },
             {
                 "id": 102,
@@ -58127,8 +58127,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 407,
-                "uuploaders": 207
+                "udownloaders": 415,
+                "uuploaders": 210
             },
             {
                 "id": 63,
@@ -58141,22 +58141,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 396,
-                "uuploaders": 257
-            },
-            {
-                "id": 65,
-                "name": "A Knight of the Seven Kingdoms S01 2160p HMAX WEB-DL H 265 DDP5 1 Atmos-BiVerseADWeb [IPT]",
-                "btih": "a1cc937fd3a63e0ebd865022d85d3e518cc92e37",
-                "resolution": "2160",
-                "encoding": "265",
-                "gigabytes": 14.024296136,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": true,
-                "i2p": false,
-                "udownloaders": 393,
-                "uuploaders": 230
+                "udownloaders": 408,
+                "uuploaders": 265
             },
             {
                 "id": 57,
@@ -58169,22 +58155,22 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 385,
-                "uuploaders": 199
+                "udownloaders": 401,
+                "uuploaders": 215
             },
             {
-                "id": 70,
-                "name": "A Knight of the Seven Kingdoms S01 720p AMZN WEB-DL DDP5 1 H 264-playWEB [IPT]",
-                "btih": "999319c8e45f0d8d30522ed35c8d29aa8457cf55",
-                "resolution": "720",
-                "encoding": "264",
-                "gigabytes": 5.762781809,
+                "id": 65,
+                "name": "A Knight of the Seven Kingdoms S01 2160p HMAX WEB-DL H 265 DDP5 1 Atmos-BiVerseADWeb [IPT]",
+                "btih": "a1cc937fd3a63e0ebd865022d85d3e518cc92e37",
+                "resolution": "2160",
+                "encoding": "265",
+                "gigabytes": 14.024296136,
                 "creation": "1970-01-01T00:00:00.000000000Z",
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 348,
-                "uuploaders": 176
+                "udownloaders": 395,
+                "uuploaders": 232
             },
             {
                 "id": 220,
@@ -58197,8 +58183,22 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 344,
-                "uuploaders": 242
+                "udownloaders": 351,
+                "uuploaders": 247
+            },
+            {
+                "id": 70,
+                "name": "A Knight of the Seven Kingdoms S01 720p AMZN WEB-DL DDP5 1 H 264-playWEB [IPT]",
+                "btih": "999319c8e45f0d8d30522ed35c8d29aa8457cf55",
+                "resolution": "720",
+                "encoding": "264",
+                "gigabytes": 5.762781809,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": true,
+                "i2p": false,
+                "udownloaders": 349,
+                "uuploaders": 177
             },
             {
                 "id": 60,
@@ -58211,8 +58211,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 329,
-                "uuploaders": 172
+                "udownloaders": 334,
+                "uuploaders": 177
             },
             {
                 "id": 76,
@@ -58225,8 +58225,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 272,
-                "uuploaders": 124
+                "udownloaders": 275,
+                "uuploaders": 126
             },
             {
                 "id": 55,
@@ -58239,8 +58239,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 257,
-                "uuploaders": 114
+                "udownloaders": 261,
+                "uuploaders": 117
             },
             {
                 "id": 42,
@@ -58253,8 +58253,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 257,
-                "uuploaders": 142
+                "udownloaders": 260,
+                "uuploaders": 145
             },
             {
                 "id": 93,
@@ -58267,8 +58267,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 239,
-                "uuploaders": 154
+                "udownloaders": 248,
+                "uuploaders": 157
             },
             {
                 "id": 83,
@@ -58282,7 +58282,7 @@
                 "private": true,
                 "i2p": false,
                 "udownloaders": 237,
-                "uuploaders": 145
+                "uuploaders": 146
             },
             {
                 "id": 54,
@@ -58295,8 +58295,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 230,
-                "uuploaders": 158
+                "udownloaders": 231,
+                "uuploaders": 160
             },
             {
                 "id": 117,
@@ -58309,8 +58309,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 206,
-                "uuploaders": 120
+                "udownloaders": 208,
+                "uuploaders": 121
             },
             {
                 "id": 75,
@@ -58323,8 +58323,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 188,
-                "uuploaders": 89
+                "udownloaders": 191,
+                "uuploaders": 91
             },
             {
                 "id": 149,
@@ -58337,8 +58337,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 136,
-                "uuploaders": 70
+                "udownloaders": 137,
+                "uuploaders": 71
             },
             {
                 "id": 226,
@@ -58352,7 +58352,7 @@
                 "private": true,
                 "i2p": false,
                 "udownloaders": 93,
-                "uuploaders": 16
+                "uuploaders": 17
             },
             {
                 "id": 67,
@@ -58365,22 +58365,8 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 77,
-                "uuploaders": 33
-            },
-            {
-                "id": 77,
-                "name": "A Knight of the Seven Kingdoms S01 BoxSet 720p DUAL HMAX WEB-DL x264 E-AC3 5.1-GeneMige [IPT]",
-                "btih": "d704218e87d670d36eeb3f4a2303efb5a00b0a37",
-                "resolution": "720",
-                "encoding": "264",
-                "gigabytes": 5.034058331,
-                "creation": "1970-01-01T00:00:00.000000000Z",
-                "ssl": false,
-                "private": true,
-                "i2p": false,
-                "udownloaders": 44,
-                "uuploaders": 20
+                "udownloaders": 79,
+                "uuploaders": 35
             },
             {
                 "id": 231,
@@ -58397,6 +58383,20 @@
                 "uuploaders": 15
             },
             {
+                "id": 77,
+                "name": "A Knight of the Seven Kingdoms S01 BoxSet 720p DUAL HMAX WEB-DL x264 E-AC3 5.1-GeneMige [IPT]",
+                "btih": "d704218e87d670d36eeb3f4a2303efb5a00b0a37",
+                "resolution": "720",
+                "encoding": "264",
+                "gigabytes": 5.034058331,
+                "creation": "1970-01-01T00:00:00.000000000Z",
+                "ssl": false,
+                "private": true,
+                "i2p": false,
+                "udownloaders": 44,
+                "uuploaders": 20
+            },
+            {
                 "id": 184,
                 "name": "A.Knight.of.the.Seven.Kingdoms.S01E06.2026.4K.HMAX.WEB-DL.DDP5.1.H.265-TURG.mkv",
                 "btih": "082d8a683e1393e4447f1ca355894c439392a483",
@@ -58407,7 +58407,7 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 22,
+                "udownloaders": 23,
                 "uuploaders": 8
             },
             {
@@ -58421,7 +58421,7 @@
                 "ssl": false,
                 "private": true,
                 "i2p": false,
-                "udownloaders": 20,
+                "udownloaders": 21,
                 "uuploaders": 12
             }
         ]
@@ -59901,98 +59901,98 @@
             {
                 "number": "BRA_week_16",
                 "btiha_size": 202,
-                "udownloaders_total": 792791,
-                "uuploaders_total": 33664
+                "udownloaders_total": 841729,
+                "uuploaders_total": 34170
             },
             {
                 "number": "CAN_week_16",
                 "btiha_size": 260,
-                "udownloaders_total": 641704,
-                "uuploaders_total": 64591
+                "udownloaders_total": 666893,
+                "uuploaders_total": 66208
             },
             {
                 "number": "CHN_week_16",
                 "btiha_size": 191,
-                "udownloaders_total": 2563534,
-                "uuploaders_total": 243937
+                "udownloaders_total": 2671965,
+                "uuploaders_total": 264613
             },
             {
                 "number": "DEU_week_16",
                 "btiha_size": 262,
-                "udownloaders_total": 617219,
-                "uuploaders_total": 103071
+                "udownloaders_total": 645731,
+                "uuploaders_total": 107479
             },
             {
                 "number": "ESP_week_16",
                 "btiha_size": 229,
-                "udownloaders_total": 530442,
-                "uuploaders_total": 28377
+                "udownloaders_total": 561442,
+                "uuploaders_total": 28883
             },
             {
                 "number": "FRA_week_16",
                 "btiha_size": 241,
-                "udownloaders_total": 928883,
-                "uuploaders_total": 45484
+                "udownloaders_total": 973125,
+                "uuploaders_total": 46347
             },
             {
                 "number": "HKG_week_16",
                 "btiha_size": 201,
-                "udownloaders_total": 131961,
-                "uuploaders_total": 5000
+                "udownloaders_total": 137144,
+                "uuploaders_total": 5094
             },
             {
                 "number": "JPN_week_16",
                 "btiha_size": 211,
-                "udownloaders_total": 364045,
-                "uuploaders_total": 7061
+                "udownloaders_total": 377956,
+                "uuploaders_total": 7208
             },
             {
                 "number": "KOR_week_16",
                 "btiha_size": 175,
-                "udownloaders_total": 3368558,
-                "uuploaders_total": 12499
+                "udownloaders_total": 3501517,
+                "uuploaders_total": 12568
             },
             {
                 "number": "MEX_week_16",
                 "btiha_size": 202,
-                "udownloaders_total": 375734,
-                "uuploaders_total": 8923
+                "udownloaders_total": 403017,
+                "uuploaders_total": 9052
             },
             {
                 "number": "NLD_week_16",
                 "btiha_size": 260,
-                "udownloaders_total": 962804,
-                "uuploaders_total": 56779
+                "udownloaders_total": 990295,
+                "uuploaders_total": 57769
             },
             {
                 "number": "RUS_week_16",
                 "btiha_size": 175,
-                "udownloaders_total": 5035224,
-                "uuploaders_total": 451071
+                "udownloaders_total": 5192411,
+                "uuploaders_total": 456716
             },
             {
                 "number": "SWE_week_16",
                 "btiha_size": 247,
-                "udownloaders_total": 228316,
-                "uuploaders_total": 20691
+                "udownloaders_total": 236117,
+                "uuploaders_total": 21044
             },
             {
                 "number": "TUR_week_16",
-                "btiha_size": 187,
-                "udownloaders_total": 1592323,
-                "uuploaders_total": 14550
+                "btiha_size": 188,
+                "udownloaders_total": 1711789,
+                "uuploaders_total": 14700
             },
             {
                 "number": "UKR_week_16",
                 "btiha_size": 181,
-                "udownloaders_total": 498981,
-                "uuploaders_total": 53399
+                "udownloaders_total": 521090,
+                "uuploaders_total": 53885
             },
             {
                 "number": "USA_week_16",
                 "btiha_size": 262,
-                "udownloaders_total": 1668189,
-                "uuploaders_total": 197196
+                "udownloaders_total": 1736443,
+                "uuploaders_total": 203211
             }
         ]
     ]
