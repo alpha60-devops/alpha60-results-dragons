@@ -692,7 +692,7 @@ week: 26
 </title>
  </path>
  </g>
-<text x="1720.000000" y="691.987208" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(0,0,0); stroke-opacity:0; stroke-width:0.5"> house-of-the-dragon-101</text>
+<text x="1720.000000" y="691.987208" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:0; stroke-width:0.5"> house-of-the-dragon-101</text>
  </g>
 <g id="line-graph-2">
  <g id="polyline-house-of-the-dragon-207">
@@ -1007,7 +1007,7 @@ week: 26
 </title>
  </path>
  </g>
-<text x="1720.000000" y="193.000000" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(0,0,0); stroke-opacity:0; stroke-width:0.5"> house-of-the-dragon-207</text>
+<text x="1720.000000" y="193.000000" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:0; stroke-width:0.5"> house-of-the-dragon-207</text>
  </g>
 <g id="line-graph-3">
  <g id="polyline-house-of-the-dragon-201">
@@ -1197,7 +1197,7 @@ week: 26
 </title>
  </path>
  </g>
-<text x="1720.000000" y="423.731973" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(0,0,0); stroke-opacity:0; stroke-width:0.5"> house-of-the-dragon-201</text>
+<text x="1720.000000" y="423.731973" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:0; stroke-width:0.5"> house-of-the-dragon-201</text>
  </g>
 <g id="line-graph-4">
  <g id="polyline-house-of-the-dragon-110">
@@ -1512,7 +1512,7 @@ week: 26
 </title>
  </path>
  </g>
-<text x="1720.000000" y="722.581941" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(0,0,0); stroke-opacity:0; stroke-width:0.5"> house-of-the-dragon-110</text>
+<text x="1720.000000" y="722.581941" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:0; stroke-width:0.5"> house-of-the-dragon-110</text>
  </g>
 <g id="line-graph-5">
  <g id="polyline-knight-of-the-seven-kingdoms-106">
@@ -2344,7 +2344,7 @@ week: 16
 </title>
 </g>
  </g>
-<text x="1112.000000" y="517.393165" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(0,0,0); stroke-opacity:0; stroke-width:0.5"> knight-of-the-seven-kingdoms-106</text>
+<text x="1112.000000" y="517.393165" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:0; stroke-width:0.5"> knight-of-the-seven-kingdoms-106</text>
  </g>
 <g id="line-graph-6">
  <g id="polyline-house-of-the-dragon-103">
@@ -2539,7 +2539,7 @@ week: 16
 </title>
  </path>
  </g>
-<text x="1112.000000" y="746.128044" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(0,0,0); stroke-opacity:0; stroke-width:0.5"> house-of-the-dragon-103</text>
+<text x="1112.000000" y="746.128044" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:0; stroke-width:0.5"> house-of-the-dragon-103</text>
  </g>
 <g id="line-graph-7">
  <g id="polyline-game-of-thrones-806">
@@ -2722,7 +2722,7 @@ week: 15
 </title>
  </circle>
  </g>
-<text x="1051.200000" y="483.026472" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(0,0,0); stroke-opacity:0; stroke-width:0.5"> game-of-thrones-806</text>
+<text x="1051.200000" y="483.026472" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:0; stroke-width:0.5"> game-of-thrones-806</text>
  </g>
 <g id="line-graph-8">
  <g id="polyline-game-of-thrones-707">
@@ -2893,7 +2893,7 @@ week: 14
 </title>
  </circle>
  </g>
-<text x="990.400000" y="656.206748" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(0,0,0); stroke-opacity:0; stroke-width:0.5"> game-of-thrones-707</text>
+<text x="990.400000" y="656.206748" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:0; stroke-width:0.5"> game-of-thrones-707</text>
  </g>
 <g id="line-graph-9">
  <g id="polyline-game-of-thrones-801">
@@ -2978,7 +2978,7 @@ week: 11
 </title>
  </circle>
  </g>
-<text x="808.000000" y="613.322634" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(0,0,0); stroke-opacity:0; stroke-width:0.5"> game-of-thrones-801</text>
+<text x="808.000000" y="613.322634" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:0; stroke-width:0.5"> game-of-thrones-801</text>
  </g>
 <g id="line-graph-10">
  <g id="polyline-game-of-thrones-701">
@@ -3035,7 +3035,7 @@ week: 7
 </title>
  </circle>
  </g>
-<text x="564.800000" y="807.305178" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(0,0,0); stroke-opacity:0; stroke-width:0.5"> game-of-thrones-701</text>
+<text x="564.800000" y="807.305178" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:0; stroke-width:0.5"> game-of-thrones-701</text>
  </g>
 <g id="line-graph-11">
  <g id="polyline-game-of-thrones-803">
@@ -3110,7 +3110,7 @@ week: 6
 </title>
  </circle>
  </g>
-<text x="504.000000" y="655.686708" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(0,0,0); stroke-opacity:0; stroke-width:0.5"> game-of-thrones-803</text>
+<text x="504.000000" y="655.686708" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:0; stroke-width:0.5"> game-of-thrones-803</text>
  </g>
 <g id="line-graph-12">
  <g id="polyline-game-of-thrones-706">
@@ -3173,7 +3173,7 @@ week: 5
 </title>
  </circle>
  </g>
-<text x="443.200000" y="764.752913" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(0,0,0); stroke-opacity:0; stroke-width:0.5"> game-of-thrones-706</text>
+<text x="443.200000" y="764.752913" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:0; stroke-width:0.5"> game-of-thrones-706</text>
  </g>
 <g id="line-graph-13">
  <g id="polyline-game-of-thrones-702">
@@ -3236,7 +3236,7 @@ week: 5
 </title>
  </circle>
  </g>
-<text x="443.200000" y="805.831073" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(0,0,0); stroke-opacity:0; stroke-width:0.5"> game-of-thrones-702</text>
+<text x="443.200000" y="805.831073" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:0; stroke-width:0.5"> game-of-thrones-702</text>
  </g>
 <g id="line-graph-14">
  <g id="polyline-game-of-thrones-703">
@@ -3299,7 +3299,7 @@ week: 5
 </title>
  </circle>
  </g>
-<text x="443.200000" y="816.214871" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(0,0,0); stroke-opacity:0; stroke-width:0.5"> game-of-thrones-703</text>
+<text x="443.200000" y="816.214871" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:0; stroke-width:0.5"> game-of-thrones-703</text>
  </g>
 <g id="line-graph-15">
  <g id="polyline-game-of-thrones-705">
@@ -3350,7 +3350,7 @@ week: 4
 </title>
  </circle>
  </g>
-<text x="382.400000" y="782.111977" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(0,0,0); stroke-opacity:0; stroke-width:0.5"> game-of-thrones-705</text>
+<text x="382.400000" y="782.111977" font-family="Atkinson Hyperlegible" font-size="12.000000pt" text-anchor="end" text-align="right" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(255,255,255); stroke-opacity:0; stroke-width:0.5"> game-of-thrones-705</text>
  </g>
  </g>
 </svg>
