@@ -1,0 +1,37 @@
+<svg xml:space="preserve"
+     xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:html="http://www.w3.org/1999/xhtml"
+id="fantasy-year-index-glyph" x="0px" y="0px"
+width="1920.000000px" height="1080.000000px"
+viewBox="0 0 1920.000000 1080.000000" enable-background="new 0 0 1920.000000 1080.000000" role="img">
+s
+<title>
+fantasy-year-index-glyph
+</title>
+<desc>
+One line table with years on the horizontal line acending from left to right. Each media object in the table is in the column of the start year of the sample.
+</desc>
+<g id="years">
+<text x="200.000000" y="560.000000" font-family="Apercu" font-size="14.000000pt" text-anchor="start" text-align="left" dominant-baseline="central" font-weight="400" font-style="normal"  style="fill:rgb(118,118,118); fill-opacity:1; stroke:rgb(118,118,118); stroke-opacity:0; stroke-width:0.5"> 2021</text>
+<text x="504.000000" y="560.000000" font-family="Apercu" font-size="14.000000pt" text-anchor="start" text-align="left" dominant-baseline="central" font-weight="400" font-style="normal"  style="fill:rgb(118,118,118); fill-opacity:1; stroke:rgb(118,118,118); stroke-opacity:0; stroke-width:0.5"> 2022</text>
+<text x="808.000000" y="560.000000" font-family="Apercu" font-size="14.000000pt" text-anchor="start" text-align="left" dominant-baseline="central" font-weight="400" font-style="normal"  style="fill:rgb(118,118,118); fill-opacity:1; stroke:rgb(118,118,118); stroke-opacity:0; stroke-width:0.5"> 2023</text>
+<text x="1112.000000" y="560.000000" font-family="Apercu" font-size="14.000000pt" text-anchor="start" text-align="left" dominant-baseline="central" font-weight="400" font-style="normal"  style="fill:rgb(118,118,118); fill-opacity:1; stroke:rgb(118,118,118); stroke-opacity:0; stroke-width:0.5"> 2024</text>
+<text x="1416.000000" y="560.000000" font-family="Apercu" font-size="14.000000pt" text-anchor="start" text-align="left" dominant-baseline="central" font-weight="400" font-style="normal"  style="fill:rgb(118,118,118); fill-opacity:1; stroke:rgb(118,118,118); stroke-opacity:0; stroke-width:0.5"> 2025</text>
+<text x="960.000000" y="650.000000" font-family="Apercu" font-size="18.000000pt" text-anchor="start" text-align="center" dominant-baseline="central" font-weight="500" font-style="normal"  style="fill:rgb(118,118,118); fill-opacity:1; stroke:rgb(118,118,118); stroke-opacity:0; stroke-width:0.5"> YEARS</text>
+ </g>
+<g id="media objects">
+<text x="294.115068" y="520.000000" font-family="Apercu" font-size="12.000000pt" text-anchor="start" text-align="left" dominant-baseline="central" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(0,0,0); stroke-opacity:0; stroke-width:2"> shadow-and-bone-01</text>
+<text x="491.506849" y="500.000000" font-family="Apercu" font-size="12.000000pt" text-anchor="start" text-align="left" dominant-baseline="central" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(0,0,0); stroke-opacity:0; stroke-width:2"> witcher-02</text>
+<text x="708.054795" y="520.000000" font-family="Apercu" font-size="12.000000pt" text-anchor="start" text-align="left" dominant-baseline="central" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(0,0,0); stroke-opacity:0; stroke-width:2"> rings-of-power-101</text>
+<text x="743.035616" y="500.000000" font-family="Apercu" font-size="12.000000pt" text-anchor="start" text-align="left" dominant-baseline="central" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(0,0,0); stroke-opacity:0; stroke-width:2"> rings-of-power-108</text>
+<text x="803.835616" y="480.000000" font-family="Apercu" font-size="12.000000pt" text-anchor="start" text-align="left" dominant-baseline="central" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(0,0,0); stroke-opacity:0; stroke-width:2"> witcher-blood-origin-01</text>
+<text x="910.443836" y="520.000000" font-family="Apercu" font-size="12.000000pt" text-anchor="start" text-align="left" dominant-baseline="central" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(0,0,0); stroke-opacity:0; stroke-width:2"> dungeons-and-dragons-honor-among-thieves</text>
+<text x="957.917808" y="500.000000" font-family="Apercu" font-size="12.000000pt" text-anchor="start" text-align="left" dominant-baseline="central" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(0,0,0); stroke-opacity:0; stroke-width:2"> witcher-03.1</text>
+<text x="981.238356" y="480.000000" font-family="Apercu" font-size="12.000000pt" text-anchor="start" text-align="left" dominant-baseline="central" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(0,0,0); stroke-opacity:0; stroke-width:2"> witcher-03.2</text>
+<text x="1313.556164" y="520.000000" font-family="Apercu" font-size="12.000000pt" text-anchor="start" text-align="left" dominant-baseline="central" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(0,0,0); stroke-opacity:0; stroke-width:2"> rings-of-power-201</text>
+<text x="1340.208219" y="500.000000" font-family="Apercu" font-size="12.000000pt" text-anchor="start" text-align="left" dominant-baseline="central" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(0,0,0); stroke-opacity:0; stroke-width:2"> rings-of-power-207</text>
+<text x="1668.361644" y="520.000000" font-family="Apercu" font-size="12.000000pt" text-anchor="start" text-align="left" dominant-baseline="central" font-weight="400" font-style="normal"  style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(0,0,0); stroke-opacity:0; stroke-width:2"> witcher-04</text>
+ </g>
+</svg>
+
