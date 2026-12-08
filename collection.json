@@ -1,0 +1,79 @@
+{
+  "id": "dragons",
+  "archive_directories": ["data", "data.fantasy"],
+  "title": "Dragons",
+  "repository": "alpha60-results-dragons",
+  "original": "alpha60-results-dragons",
+  "revision": "2e43b88c0123d8d16bb517fff06cfc9fe5f18119",
+  "aliases": [
+    "Game of Thrones",
+    "Song of Ice and Fire"
+  ],
+  "scope": "Sampled episodes of Game of Thrones, House of the Dragon and A Knight of the Seven Kingdoms.",
+  "study": "docs/dragons-premieres.html",
+  "question": "How did the Game of Thrones season-eight premiere and the House of the Dragon series premiere circulate?",
+  "pair": [
+    "game-of-thrones-801",
+    "house-of-the-dragon-101"
+  ],
+  "labels": [
+    "Game of Thrones S8 premiere",
+    "House of the Dragon premiere"
+  ],
+  "notes": "The original Song of Ice and Fire roster contains 16 samples. The season-three finale of House of the Dragon joins this edition from the 2026 annual roster. The wider fantasy comparison set, including The Witcher and The Rings of Power, has its own archived results.",
+  "samples": [
+    {
+      "sample": "game-of-thrones-701"
+    },
+    {
+      "sample": "game-of-thrones-702"
+    },
+    {
+      "sample": "game-of-thrones-703"
+    },
+    {
+      "sample": "game-of-thrones-705"
+    },
+    {
+      "sample": "game-of-thrones-706"
+    },
+    {
+      "sample": "game-of-thrones-707"
+    },
+    {
+      "sample": "game-of-thrones-801"
+    },
+    {
+      "sample": "game-of-thrones-803"
+    },
+    {
+      "sample": "game-of-thrones-806"
+    },
+    {
+      "sample": "house-of-the-dragon-101"
+    },
+    {
+      "sample": "house-of-the-dragon-103"
+    },
+    {
+      "sample": "house-of-the-dragon-110"
+    },
+    {
+      "sample": "house-of-the-dragon-201"
+    },
+    {
+      "sample": "house-of-the-dragon-207"
+    },
+    {
+      "sample": "house-of-the-dragon-301"
+    },
+    {
+      "sample": "knight-of-the-seven-kingdoms-106"
+    },
+    {
+      "sample": "house-of-the-dragon-308",
+      "annual_source": 2026
+    }
+  ],
+  "release": "2026-12-07"
+}

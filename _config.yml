@@ -1,0 +1,5 @@
+title: "Dragons"
+theme: jekyll-theme-minimal
+url: "https://alpha60-devops.github.io"
+baseurl: "/alpha60-results-dragons"
+exclude: [bin, data, data.fantasy]
