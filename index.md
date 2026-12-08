@@ -15,6 +15,8 @@ description: "Game of Thrones, House of the Dragon and A Knight of the Seven Kin
 - [Original 16-sample measurements](resources/song-of-fire-and-ice-media-objects-table.html)
 - [Wider fantasy comparison](resources/fantasy-media-objects-table.html)
 
+The annual audits followed two episodes for longer. They add 16 weekly observations for *House of the Dragon* episode 301 and four for *A Knight of the Seven Kingdoms* episode 106. [Annual audit edition](https://alpha60-devops.github.io/alpha60-results/collections/dragons/)
+
 ## Data
 
 - [Pinned archive downloads and SHA-256 checksums](releases/2026-12-07/archives.csv)
